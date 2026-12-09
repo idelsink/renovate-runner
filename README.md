@@ -49,7 +49,7 @@ Any dependency in any file can be tracked by adding a `# renovate:` comment abov
 
 ```bash
 # renovate: datasource=docker depName=ghcr.io/renovatebot/renovate versioning=semver
-RENOVATE_IMAGE="ghcr.io/renovatebot/renovate:45.15.3@sha256:f4c70585410bf5dde200c00985dd518991257dad21d55e455e071269a0fbe726"
+RENOVATE_IMAGE="ghcr.io/renovatebot/renovate:45.25.0@sha256:649f85f5fccae41ccccd27fba1338d118c645478ac70a02c9bf9326682ea8da9"
 
 # renovate: datasource=github-releases depName=cli/cli
 CLI_VERSION="v2.106.1"
