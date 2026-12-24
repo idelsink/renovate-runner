@@ -12,19 +12,15 @@ import JSON5 from 'json5';
 // Approach based on: https://www.jvt.me/posts/2024/06/28/renovate-regex-test/
 // That article uses: import { extractPackageFile } from 'renovate/dist/modules/manager/custom/regex'
 //
-// As of Renovate v39+ (Rolldown bundler), the module no longer exports named
-// symbols directly. Instead the entire namespace is wrapped under `regex_exports`
-// a CJS interop key injected by Rolldown. We therefore import the file and
-// pull extractPackageFile out of that wrapper. If a future Renovate upgrade
-// breaks this, the guard below will throw a clear message.
+// This is a Renovate internal, so the guard below fails loudly if the path or export changes.
 const regexMod = await import('renovate/dist/modules/manager/custom/regex/index.js');
-if (!regexMod.regex_exports?.extractPackageFile) {
+if (!regexMod.extractPackageFile) {
   throw new Error(
     'Could not find extractPackageFile in renovate/dist/modules/manager/custom/regex/index.js. ' +
     'The internal path or export shape may have changed. Update the import in tests/helpers.mjs.'
   );
 }
-const { extractPackageFile } = regexMod.regex_exports;
+const { extractPackageFile } = regexMod;
 
 // default.json is JSON5 (line comments + trailing commas).
 const raw = readFileSync(new URL('../default.json', import.meta.url), 'utf8');
