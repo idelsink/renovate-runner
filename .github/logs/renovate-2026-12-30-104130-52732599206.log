@@ -1,0 +1,2338 @@
+[2026-12-30T10:40:19.104Z] [command]/usr/bin/docker run --rm --volume /home/runner/work/renovate-runner/renovate-runner/config.js:/usr/src/app/config.js:ro --volume /home/runner/work/_temp/renovate-cache/renovate/repository:/tmp/renovate/cache/renovate/repository --env RENOVATE_RUNNER_REPO --env RENOVATE_TOKEN --env RENOVATE_REPOSITORIES --env LOG_LEVEL --env CI ghcr.io/renovatebot/renovate:45.57.0@sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392
+[2026-12-30T10:40:20.950Z] Unable to find image 'ghcr.io/renovatebot/renovate:45.57.0@sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392' locally
+[2026-12-30T10:40:21.453Z] ghcr.io/renovatebot/renovate@sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392: Pulling from renovatebot/renovate
+[2026-12-30T10:40:21.660Z] 973cd1c1109b: Pulling fs layer
+[2026-12-30T10:40:21.660Z] 4f4fb700ef54: Pulling fs layer
+[2026-12-30T10:40:21.661Z] fc7af238886c: Pulling fs layer
+[2026-12-30T10:40:21.661Z] 7247fe10d1c1: Pulling fs layer
+[2026-12-30T10:40:21.661Z] 407d64440773: Pulling fs layer
+[2026-12-30T10:40:21.661Z] 059bb13a5dd6: Pulling fs layer
+[2026-12-30T10:40:21.661Z] c86ea83e3297: Pulling fs layer
+[2026-12-30T10:40:21.661Z] 1d6bf2d57baf: Pulling fs layer
+[2026-12-30T10:40:21.661Z] 8b59ae7d07e5: Pulling fs layer
+[2026-12-30T10:40:21.661Z] 764c217735fc: Pulling fs layer
+[2026-12-30T10:40:21.661Z] 7bcc7589ecc6: Pulling fs layer
+[2026-12-30T10:40:21.661Z] 5bd81f3bd467: Pulling fs layer
+[2026-12-30T10:40:21.752Z] 4f4fb700ef54: Already exists
+[2026-12-30T10:40:21.854Z] 7247fe10d1c1: Download complete
+[2026-12-30T10:40:21.855Z] 059bb13a5dd6: Download complete
+[2026-12-30T10:40:21.858Z] 5bd81f3bd467: Download complete
+[2026-12-30T10:40:21.858Z] c86ea83e3297: Download complete
+[2026-12-30T10:40:21.861Z] 8b59ae7d07e5: Download complete
+[2026-12-30T10:40:22.056Z] adb02849cbc4: Download complete
+[2026-12-30T10:40:22.057Z] 1d6bf2d57baf: Download complete
+[2026-12-30T10:40:22.155Z] 973cd1c1109b: Download complete
+[2026-12-30T10:40:22.253Z] fc7af238886c: Download complete
+[2026-12-30T10:40:22.254Z] 407d64440773: Download complete
+[2026-12-30T10:40:22.454Z] 764c217735fc: Download complete
+[2026-12-30T10:40:22.752Z] 7bcc7589ecc6: Download complete
+[2026-12-30T10:40:22.759Z] 973cd1c1109b: Pull complete
+[2026-12-30T10:40:23.154Z] 7247fe10d1c1: Pull complete
+[2026-12-30T10:40:23.658Z] fc7af238886c: Pull complete
+[2026-12-30T10:40:24.058Z] 407d64440773: Pull complete
+[2026-12-30T10:40:24.260Z] 1d6bf2d57baf: Pull complete
+[2026-12-30T10:40:26.255Z] 5bd81f3bd467: Pull complete
+[2026-12-30T10:40:26.255Z] c86ea83e3297: Pull complete
+[2026-12-30T10:40:26.258Z] 7bcc7589ecc6: Pull complete
+[2026-12-30T10:40:29.800Z] 764c217735fc: Pull complete
+[2026-12-30T10:40:29.953Z] 059bb13a5dd6: Pull complete
+[2026-12-30T10:40:30.054Z] 8b59ae7d07e5: Pull complete
+[2026-12-30T10:40:30.297Z] 4f4fb700ef54: Pull complete
+[2026-12-30T10:40:30.297Z] Digest: sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392
+[2026-12-30T10:40:30.297Z] Status: Downloaded newer image for ghcr.io/renovatebot/renovate@sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392
+[2026-12-30T10:40:36.987Z]  INFO: Renovate started
+[2026-12-30T10:40:36.988Z]        "renovateVersion": "45.57.0"
+[2026-12-30T10:40:36.988Z] DEBUG: Using RE2 regex engine
+[2026-12-30T10:40:36.988Z] DEBUG: Parsing configs
+[2026-12-30T10:40:36.995Z] DEBUG: Checking for config file in config.js
+[2026-12-30T10:40:37.000Z]  WARN: Config needs migrating
+[2026-12-30T10:40:37.000Z]        "configType": "config.js",
+[2026-12-30T10:40:37.000Z]        "originalConfig": {
+[2026-12-30T10:40:37.000Z]          "platform": "github",
+[2026-12-30T10:40:37.000Z]          "repositoryCache": "enabled",
+[2026-12-30T10:40:37.000Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-30T10:40:37.000Z]          "dependencyDashboardFooter": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)",
+[2026-12-30T10:40:37.000Z]          "onboardingConfig": {
+[2026-12-30T10:40:37.000Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-30T10:40:37.000Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-30T10:40:37.000Z]          }
+[2026-12-30T10:40:37.000Z]        },
+[2026-12-30T10:40:37.000Z]        "migratedConfig": {
+[2026-12-30T10:40:37.000Z]          "platform": "github",
+[2026-12-30T10:40:37.000Z]          "repositoryCache": "enabled",
+[2026-12-30T10:40:37.000Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-30T10:40:37.000Z]          "dependencyDashboard": {
+[2026-12-30T10:40:37.000Z]            "footer": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)"
+[2026-12-30T10:40:37.000Z]          },
+[2026-12-30T10:40:37.000Z]          "onboardingConfig": {
+[2026-12-30T10:40:37.000Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-30T10:40:37.000Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-30T10:40:37.000Z]          }
+[2026-12-30T10:40:37.000Z]        }
+[2026-12-30T10:40:37.006Z] DEBUG: No additional config file found specified - skipping
+[2026-12-30T10:40:37.016Z] DEBUG: File config
+[2026-12-30T10:40:37.016Z]        "config": {
+[2026-12-30T10:40:37.016Z]          "platform": "github",
+[2026-12-30T10:40:37.016Z]          "repositoryCache": "enabled",
+[2026-12-30T10:40:37.016Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-30T10:40:37.016Z]          "dependencyDashboard": {
+[2026-12-30T10:40:37.016Z]            "footer": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)"
+[2026-12-30T10:40:37.016Z]          },
+[2026-12-30T10:40:37.016Z]          "onboardingConfig": {
+[2026-12-30T10:40:37.016Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-30T10:40:37.016Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-30T10:40:37.016Z]          }
+[2026-12-30T10:40:37.016Z]        }
+[2026-12-30T10:40:37.016Z] DEBUG: Additional file config
+[2026-12-30T10:40:37.016Z]        "config": {}
+[2026-12-30T10:40:37.016Z] DEBUG: CLI config
+[2026-12-30T10:40:37.016Z]        "config": {}
+[2026-12-30T10:40:37.016Z] DEBUG: Env config
+[2026-12-30T10:40:37.016Z]        "config": {
+[2026-12-30T10:40:37.016Z]          "hostRules": [],
+[2026-12-30T10:40:37.016Z]          "token": "***********",
+[2026-12-30T10:40:37.016Z]          "repositories": ["idelsink/renovate-runner"]
+[2026-12-30T10:40:37.016Z]        }
+[2026-12-30T10:40:37.016Z] DEBUG: Resolved global extends
+[2026-12-30T10:40:37.016Z]        "config": undefined
+[2026-12-30T10:40:37.017Z] DEBUG: Combined config
+[2026-12-30T10:40:37.017Z]        "config": {
+[2026-12-30T10:40:37.017Z]          "platform": "github",
+[2026-12-30T10:40:37.017Z]          "repositoryCache": "enabled",
+[2026-12-30T10:40:37.017Z]          "allowedUnsafeExecutions": ["mise"],
+[2026-12-30T10:40:37.017Z]          "dependencyDashboard": {
+[2026-12-30T10:40:37.017Z]            "footer": "- [ ] <!-- trigger-run --> Trigger a Renovate run - [workflow runs & logs ↗](https://github.com/idelsink/renovate-runner/actions/workflows/renovate.yaml)"
+[2026-12-30T10:40:37.017Z]          },
+[2026-12-30T10:40:37.017Z]          "onboardingConfig": {
+[2026-12-30T10:40:37.017Z]            "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-30T10:40:37.017Z]            "extends": ["github>idelsink/renovate-runner"]
+[2026-12-30T10:40:37.017Z]          },
+[2026-12-30T10:40:37.017Z]          "hostRules": [],
+[2026-12-30T10:40:37.017Z]          "token": "***********",
+[2026-12-30T10:40:37.017Z]          "repositories": ["idelsink/renovate-runner"]
+[2026-12-30T10:40:37.017Z]        }
+[2026-12-30T10:40:37.017Z] DEBUG: Enabling forkProcessing while in non-autodiscover mode
+[2026-12-30T10:40:37.017Z] DEBUG: Enabling onboardingNoDeps while in non-autodiscover mode
+[2026-12-30T10:40:37.046Z] DEBUG: Found valid git version: 2.56.1
+[2026-12-30T10:40:37.048Z] DEBUG: Containerbase image version is compatible
+[2026-12-30T10:40:37.048Z]        "version": "15.1.63"
+[2026-12-30T10:40:37.048Z] DEBUG: Setting global hostRules
+[2026-12-30T10:40:37.051Z] DEBUG: Using default github endpoint: https://api.github.com/
+[2026-12-30T10:40:37.055Z] DEBUG: hostRules: authentication already set for api.github.com
+[2026-12-30T10:40:37.056Z] DEBUG: Using queue: host=api.github.com, concurrency=16
+[2026-12-30T10:40:37.398Z] DEBUG: Platform config
+[2026-12-30T10:40:37.398Z]        "platformConfig": {
+[2026-12-30T10:40:37.398Z]          "host": {"type": "github", "apiUrl": {}},
+[2026-12-30T10:40:37.398Z]          "isGHApp": true,
+[2026-12-30T10:40:37.398Z]          "userDetails": {
+[2026-12-30T10:40:37.398Z]            "username": "renovate-iws[bot]",
+[2026-12-30T10:40:37.398Z]            "name": "renovate-iws[bot]",
+[2026-12-30T10:40:37.398Z]            "id": 260228940,
+[2026-12-30T10:40:37.398Z]            "email": null
+[2026-12-30T10:40:37.398Z]          }
+[2026-12-30T10:40:37.398Z]        },
+[2026-12-30T10:40:37.398Z]        "renovateUsername": "renovate-iws[bot]"
+[2026-12-30T10:40:37.401Z] DEBUG: Using platform gitAuthor: renovate-iws[bot] <260228940+renovate-iws[bot]@users.noreply.github.com>
+[2026-12-30T10:40:37.402Z] DEBUG: Adding token authentication for api.github.com (hostType=github) to hostRules
+[2026-12-30T10:40:37.403Z] DEBUG: Using baseDir: /tmp/renovate
+[2026-12-30T10:40:37.403Z] DEBUG: Using cacheDir: /tmp/renovate/cache
+[2026-12-30T10:40:37.404Z] DEBUG: Using containerbaseDir: /tmp/renovate/cache/containerbase
+[2026-12-30T10:40:37.404Z] DEBUG: Initializing Renovate internal cache into /tmp/renovate/cache/renovate/renovate-cache-v1
+[2026-12-30T10:40:37.405Z] DEBUG: Commits limit = null
+[2026-12-30T10:40:37.405Z] DEBUG: Setting global hostRules
+[2026-12-30T10:40:37.407Z] DEBUG: Adding token authentication for api.github.com (hostType=github) to hostRules
+[2026-12-30T10:40:37.407Z] DEBUG: validatePresets()
+[2026-12-30T10:40:37.426Z] DEBUG: Reinitializing hostRules for repo
+[2026-12-30T10:40:37.426Z] DEBUG: Clearing hostRules
+[2026-12-30T10:40:37.426Z] DEBUG: Adding token authentication for api.github.com (hostType=github) to hostRules
+[2026-12-30T10:40:37.430Z]  INFO: Repository started (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:37.430Z]        "renovateVersion": "45.57.0"
+[2026-12-30T10:40:37.431Z] DEBUG: Using localDir: /tmp/renovate/repos/github/idelsink/renovate-runner (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:37.431Z] DEBUG: PackageFiles.clear() - Package files deleted (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:37.433Z] DEBUG: initRepo("idelsink/renovate-runner") (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:37.434Z] DEBUG: hostRules: authentication already set for api.github.com (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:37.434Z] DEBUG: Using queue: host=api.github.com, concurrency=16 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:37.797Z] DEBUG: idelsink/renovate-runner default branch = main (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:37.798Z] DEBUG: Issues cache: Adding 1 issues to reconcile queue (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:37.798Z] DEBUG: Using app token for git init (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:37.799Z] DEBUG: fetchBranchCommits(): url=https://**redacted**@github.com/idelsink/renovate-runner.git (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.242Z] DEBUG: Repository cache is restored from revision 13 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.243Z] DEBUG: Resetting npmrc (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.243Z] DEBUG: Resetting npmrc (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.243Z] DEBUG: checkOnboarding() (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.243Z] DEBUG: isOnboarded() (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.244Z] DEBUG: findPr(renovate/configure, Configure Renovate, !open) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.244Z] DEBUG: PR cache: sync fetch (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.638Z] DEBUG: http cache: saving https://api.github.com/repos/idelsink/renovate-runner/pulls?per_page=20&state=all&sort=updated&direction=desc&page=1 (etag="78656f8f6fe97637bd04e04e6c385c5f8740056be833c3e215f54b7dfa54faad", lastModified=undefined) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.638Z] DEBUG: PR cache: Filtered 20 PRs to 19 (user=renovate-iws[bot]) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.663Z] DEBUG: PR cache: getPrList success (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.663Z]        "pullsTotal": 324,
+[2026-12-30T10:40:38.663Z]        "requestsTotal": 1,
+[2026-12-30T10:40:38.663Z]        "apiQuotaAffected": true,
+[2026-12-30T10:40:38.663Z]        "durationMs": 419
+[2026-12-30T10:40:38.664Z] DEBUG: findPr(renovate/configure, chore: Configure Renovate, !open) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.664Z] DEBUG: Checking cached config file name (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.869Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/renovate-runner/contents/renovate.json from 2026-12-29T10:53:29.431Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.871Z] DEBUG: Existing config file confirmed (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.871Z] DEBUG: Repository config (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:38.871Z]        "fileName": "renovate.json",
+[2026-12-30T10:40:38.871Z]        "config": {
+[2026-12-30T10:40:38.871Z]          "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-30T10:40:38.871Z]          "extends": ["github>idelsink/renovate-runner"],
+[2026-12-30T10:40:38.871Z]          "automerge": true,
+[2026-12-30T10:40:38.871Z]          "automergeType": "pr",
+[2026-12-30T10:40:38.871Z]          "platformAutomerge": true,
+[2026-12-30T10:40:38.871Z]          "packageRules": [
+[2026-12-30T10:40:38.871Z]            {
+[2026-12-30T10:40:38.871Z]              "description": "Group all Renovate version updates into a single PR",
+[2026-12-30T10:40:38.871Z]              "matchDepNames": [
+[2026-12-30T10:40:38.871Z]                "renovate",
+[2026-12-30T10:40:38.871Z]                "renovatebot/renovate",
+[2026-12-30T10:40:38.871Z]                "ghcr.io/renovatebot/renovate"
+[2026-12-30T10:40:38.871Z]              ],
+[2026-12-30T10:40:38.871Z]              "groupName": "renovate",
+[2026-12-30T10:40:38.871Z]              "group": {"commitMessageExtra": "to {{newVersion}}"}
+[2026-12-30T10:40:38.871Z]            }
+[2026-12-30T10:40:38.871Z]          ]
+[2026-12-30T10:40:38.871Z]        }
+[2026-12-30T10:40:38.871Z] DEBUG: Repo is onboarded (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.006Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/renovate-runner/contents/renovate.json from 2026-12-30T10:40:38.869Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.006Z] DEBUG: migrateAndValidate() (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.007Z] DEBUG: No config migration necessary (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.008Z] DEBUG: Post-massage config (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.008Z]        "config": {
+[2026-12-30T10:40:39.008Z]          "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-30T10:40:39.008Z]          "extends": ["github>idelsink/renovate-runner"],
+[2026-12-30T10:40:39.008Z]          "automerge": true,
+[2026-12-30T10:40:39.008Z]          "automergeType": "pr",
+[2026-12-30T10:40:39.008Z]          "platformAutomerge": true,
+[2026-12-30T10:40:39.008Z]          "packageRules": [
+[2026-12-30T10:40:39.008Z]            {
+[2026-12-30T10:40:39.008Z]              "description": ["Group all Renovate version updates into a single PR"],
+[2026-12-30T10:40:39.008Z]              "matchDepNames": [
+[2026-12-30T10:40:39.008Z]                "renovate",
+[2026-12-30T10:40:39.008Z]                "renovatebot/renovate",
+[2026-12-30T10:40:39.008Z]                "ghcr.io/renovatebot/renovate"
+[2026-12-30T10:40:39.008Z]              ],
+[2026-12-30T10:40:39.008Z]              "groupName": "renovate",
+[2026-12-30T10:40:39.008Z]              "group": {"commitMessageExtra": "to {{newVersion}}"}
+[2026-12-30T10:40:39.008Z]            }
+[2026-12-30T10:40:39.008Z]          ]
+[2026-12-30T10:40:39.008Z]        }
+[2026-12-30T10:40:39.145Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/renovate-runner/contents/default.json from 2026-12-29T10:52:41.186Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.152Z] DEBUG: Resolved shallow config, without merging internal presets (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.152Z]        "renovateVersion": "45.57.0",
+[2026-12-30T10:40:39.152Z]        "config": {
+[2026-12-30T10:40:39.152Z]          "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+[2026-12-30T10:40:39.152Z]          "schedule": ["before 6am on Monday"],
+[2026-12-30T10:40:39.152Z]          "prConcurrentLimit": 5,
+[2026-12-30T10:40:39.152Z]          "postUpdateOptions": ["npmInstallTwice"],
+[2026-12-30T10:40:39.152Z]          "customManagers": [
+[2026-12-30T10:40:39.152Z]            {
+[2026-12-30T10:40:39.152Z]              "customType": "regex",
+[2026-12-30T10:40:39.152Z]              "description": [
+[2026-12-30T10:40:39.152Z]                "Container image references with digest pinning (registry/image:1.2.3@shaabc123...), annotated with # renovate: or // renovate:. Captures tag as currentValue and sha256 as currentDigest for atomic updates."
+[2026-12-30T10:40:39.152Z]              ],
+[2026-12-30T10:40:39.152Z]              "managerFilePatterns": ["/./"],
+[2026-12-30T10:40:39.152Z]              "matchStrings": [
+[2026-12-30T10:40:39.152Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)@(?<currentDigest>[^\\s\"']+)"
+[2026-12-30T10:40:39.152Z]              ],
+[2026-12-30T10:40:39.152Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-30T10:40:39.152Z]            },
+[2026-12-30T10:40:39.152Z]            {
+[2026-12-30T10:40:39.152Z]              "customType": "regex",
+[2026-12-30T10:40:39.152Z]              "description": [
+[2026-12-30T10:40:39.152Z]                "Container image references with tag only (no digest), annotated with # renovate: or // renovate:. Matches key-value lines where the value is a registry/path:tag."
+[2026-12-30T10:40:39.152Z]              ],
+[2026-12-30T10:40:39.152Z]              "managerFilePatterns": ["/./"],
+[2026-12-30T10:40:39.152Z]              "matchStrings": [
+[2026-12-30T10:40:39.152Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)(?:[\"'\\s]|$)"
+[2026-12-30T10:40:39.152Z]              ],
+[2026-12-30T10:40:39.152Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-30T10:40:39.152Z]            },
+[2026-12-30T10:40:39.152Z]            {
+[2026-12-30T10:40:39.152Z]              "customType": "regex",
+[2026-12-30T10:40:39.152Z]              "description": [
+[2026-12-30T10:40:39.152Z]                "Plain version strings annotated with # renovate: or // renovate:. Handles both assignment (KEY=) and key-value (key:) styles for any datasource."
+[2026-12-30T10:40:39.152Z]              ],
+[2026-12-30T10:40:39.152Z]              "managerFilePatterns": ["/./"],
+[2026-12-30T10:40:39.152Z]              "matchStrings": [
+[2026-12-30T10:40:39.152Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?(?<currentValue>[^\\s@\"'#:]+)(?:[\"'\\s]|$)"
+[2026-12-30T10:40:39.152Z]              ],
+[2026-12-30T10:40:39.152Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-30T10:40:39.152Z]            }
+[2026-12-30T10:40:39.152Z]          ],
+[2026-12-30T10:40:39.152Z]          "packageRules": [
+[2026-12-30T10:40:39.152Z]            {
+[2026-12-30T10:40:39.152Z]              "description": [
+[2026-12-30T10:40:39.152Z]                "Ensure github-actions inline comments always use full vX.Y.Z semver tags"
+[2026-12-30T10:40:39.152Z]              ],
+[2026-12-30T10:40:39.152Z]              "matchManagers": ["github-actions"],
+[2026-12-30T10:40:39.152Z]              "matchDepTypes": ["action"],
+[2026-12-30T10:40:39.152Z]              "extractVersion": "^(?<version>v?\\d+\\.\\d+\\.\\d+)$",
+[2026-12-30T10:40:39.152Z]              "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$"
+[2026-12-30T10:40:39.152Z]            },
+[2026-12-30T10:40:39.152Z]            {
+[2026-12-30T10:40:39.152Z]              "description": [
+[2026-12-30T10:40:39.152Z]                "Disable digest pinning for regex manager deps without a currentDigest capture group"
+[2026-12-30T10:40:39.152Z]              ],
+[2026-12-30T10:40:39.152Z]              "matchManagers": ["custom.regex"],
+[2026-12-30T10:40:39.152Z]              "matchUpdateTypes": ["pin", "pinDigest"],
+[2026-12-30T10:40:39.152Z]              "enabled": false
+[2026-12-30T10:40:39.152Z]            },
+[2026-12-30T10:40:39.152Z]            {
+[2026-12-30T10:40:39.152Z]              "description": ["Disable digest pinning for kustomize OCI helmCharts"],
+[2026-12-30T10:40:39.152Z]              "matchManagers": ["kustomize"],
+[2026-12-30T10:40:39.152Z]              "matchDepTypes": ["HelmChart"],
+[2026-12-30T10:40:39.152Z]              "matchUpdateTypes": ["pin", "pinDigest"],
+[2026-12-30T10:40:39.152Z]              "enabled": false
+[2026-12-30T10:40:39.152Z]            },
+[2026-12-30T10:40:39.152Z]            {
+[2026-12-30T10:40:39.152Z]              "description": ["Group all Renovate version updates into a single PR"],
+[2026-12-30T10:40:39.152Z]              "matchDepNames": [
+[2026-12-30T10:40:39.152Z]                "renovate",
+[2026-12-30T10:40:39.152Z]                "renovatebot/renovate",
+[2026-12-30T10:40:39.152Z]                "ghcr.io/renovatebot/renovate"
+[2026-12-30T10:40:39.152Z]              ],
+[2026-12-30T10:40:39.152Z]              "groupName": "renovate",
+[2026-12-30T10:40:39.152Z]              "group": {"commitMessageExtra": "to {{newVersion}}"}
+[2026-12-30T10:40:39.152Z]            }
+[2026-12-30T10:40:39.152Z]          ],
+[2026-12-30T10:40:39.152Z]          "automerge": true,
+[2026-12-30T10:40:39.152Z]          "automergeType": "pr",
+[2026-12-30T10:40:39.152Z]          "platformAutomerge": true
+[2026-12-30T10:40:39.152Z]        },
+[2026-12-30T10:40:39.152Z]        "visitedPresets": {
+[2026-12-30T10:40:39.152Z]          "merged": ["github>idelsink/renovate-runner"],
+[2026-12-30T10:40:39.152Z]          "unmerged": ["config:best-practices"]
+[2026-12-30T10:40:39.152Z]        }
+[2026-12-30T10:40:39.919Z] DEBUG: Found repo ignorePaths (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.919Z]        "ignorePaths": [
+[2026-12-30T10:40:39.919Z]          "**/node_modules/**",
+[2026-12-30T10:40:39.919Z]          "**/bower_components/**",
+[2026-12-30T10:40:39.919Z]          "**/vendor/**",
+[2026-12-30T10:40:39.919Z]          "**/examples/**",
+[2026-12-30T10:40:39.919Z]          "**/__tests__/**",
+[2026-12-30T10:40:39.919Z]          "**/test/**",
+[2026-12-30T10:40:39.919Z]          "**/tests/**",
+[2026-12-30T10:40:39.919Z]          "**/__fixtures__/**",
+[2026-12-30T10:40:39.919Z]          "**/.mise/locks/**",
+[2026-12-30T10:40:39.920Z]          "**/.config/mise/locks/**"
+[2026-12-30T10:40:39.920Z]        ]
+[2026-12-30T10:40:39.932Z] DEBUG: No vulnerability alerts enabled for repo (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.932Z] DEBUG: No vulnerability alerts found (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.933Z] DEBUG: findIssue(Dependency Dashboard) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.934Z] DEBUG: Issues cache: Done reconciling by iterating over all items (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.934Z] DEBUG: Issues cache: synced (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:39.934Z] DEBUG: Found issue 173 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.206Z] DEBUG: http cache: saving https://api.github.com/repos/idelsink/renovate-runner/issues/173 (etag=W/"a440a02090eb2e16aef4af114cd0cf3be75718f6aca6ce17bb36741358e64be9", lastModified=Wed, 30 Dec 2026 10:40:17 GMT) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.206Z] DEBUG: Issues cache: Updating issue 173 in cache (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.207Z] DEBUG: No baseBranches (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.207Z] DEBUG: extract() (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.305Z] DEBUG: Cached extract for sha=3fa4d17ce9b8732ed7f1f11528596e8c79fda5ad is valid and can be used (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.306Z]  INFO: Dependency extraction complete (repository=idelsink/renovate-runner, baseBranch=main)
+[2026-12-30T10:40:40.306Z]        "stats": {
+[2026-12-30T10:40:40.306Z]          "managers": {
+[2026-12-30T10:40:40.306Z]            "github-actions": {"fileCount": 4, "depCount": 32},
+[2026-12-30T10:40:40.306Z]            "mise": {"fileCount": 1, "depCount": 3},
+[2026-12-30T10:40:40.306Z]            "npm": {"fileCount": 2, "depCount": 8},
+[2026-12-30T10:40:40.306Z]            "regex": {"fileCount": 6, "depCount": 9},
+[2026-12-30T10:40:40.306Z]            "renovate-config": {"fileCount": 1, "depCount": 1}
+[2026-12-30T10:40:40.306Z]          },
+[2026-12-30T10:40:40.306Z]          "total": {"fileCount": 14, "depCount": 53}
+[2026-12-30T10:40:40.306Z]        }
+[2026-12-30T10:40:40.453Z] DEBUG: Using queue: host=ghcr.io, concurrency=16 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.461Z] DEBUG: hostRules: no authentication for registry.npmjs.org (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.461Z] DEBUG: Using queue: host=registry.npmjs.org, concurrency=999 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.467Z] DEBUG: Dependency renovate has unsupported/unversioned value #|//) (versioning=npm) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.467Z] DEBUG: Skipping renovate because no currentDigest or pinDigests (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.483Z] DEBUG: hostRules: no authentication for nodejs.org (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.483Z] DEBUG: Using queue: host=nodejs.org, concurrency=16 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.565Z] DEBUG: http cache: saving https://registry.npmjs.org/@octokit%2Fwebhooks-methods (etag=W/"281b0cb9797930a44b6df7628c198d43", lastModified=Fri, 24 Jul 2026 15:24:30 GMT) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.571Z] DEBUG: http cache: saving https://registry.npmjs.org/dedent (etag=W/"4cddce29d641f483c49ebba6af508744", lastModified=Sun, 01 Mar 2026 16:03:40 GMT) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.575Z] DEBUG: http cache: saving https://registry.npmjs.org/json5 (etag=W/"4542fa6a10029138c66fafc011093d93", lastModified=Sat, 04 Mar 2023 17:04:34 GMT) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.600Z] DEBUG: http cache: saving https://registry.npmjs.org/@octokit%2Fcore (etag=W/"86d063b8ae7449fa651c489aa7311f47", lastModified=Sun, 30 Aug 2026 21:28:57 GMT) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.607Z] DEBUG: http cache: saving https://registry.npmjs.org/@octokit%2Fauth-app (etag=W/"e846219623a2d11fee9154b257dab262", lastModified=Tue, 01 Sep 2026 20:19:55 GMT) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.614Z] DEBUG: Package abandonment detected: @octokit/webhooks-methods (npm) - most recent release: 2025-05-20T15:41:37.592Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.637Z] DEBUG: Package abandonment detected: json5 (npm) - most recent release: 2022-12-31T17:11:32.047Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:40.707Z] DEBUG: http cache: saving https://ghcr.io/token?scope=repository%3Arenovatebot%2Frenovate%3Apull&service=ghcr.io (etag=undefined, lastModified=undefined) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:41.191Z] DEBUG: http cache: saving https://registry.npmjs.org/wrangler (etag=W/"8e79fd76bb38138b7ab97bcac530a4e5", lastModified=Tue, 22 Dec 2026 14:37:43 GMT) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:43.378Z] DEBUG: http cache: saving https://registry.npmjs.org/renovate (etag=W/"2214302828476dfb21eadb873210cca0", lastModified=Wed, 30 Dec 2026 02:52:17 GMT) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:47.210Z] DEBUG: getLabels(https://ghcr.io, renovatebot/renovate, latest) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:47.211Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, latest, getText) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:47.401Z] DEBUG: http cache: saving https://ghcr.io/v2/renovatebot/renovate/manifests/latest (etag="sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767", lastModified=undefined) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:47.403Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, sha256:37b311a0a4b3f470677a91273e8885c1f1f0799a38b02a7d3559a1e4e58d5d7b, getText) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:47.571Z] DEBUG: http cache: saving https://ghcr.io/v2/renovatebot/renovate/manifests/sha256:37b311a0a4b3f470677a91273e8885c1f1f0799a38b02a7d3559a1e4e58d5d7b (etag="sha256:37b311a0a4b3f470677a91273e8885c1f1f0799a38b02a7d3559a1e4e58d5d7b", lastModified=undefined) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:47.737Z] DEBUG: found labels in manifest (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:47.737Z]        "labels": {
+[2026-12-30T10:40:47.737Z]          "maintainer": "Rhys Arkins <rhys@arkins.net>",
+[2026-12-30T10:40:47.737Z]          "name": "renovate",
+[2026-12-30T10:40:47.737Z]          "org.label-schema.version": "45.60.0",
+[2026-12-30T10:40:47.737Z]          "org.opencontainers.image.licenses": "AGPL-3.0-only",
+[2026-12-30T10:40:47.737Z]          "org.opencontainers.image.source": "https://github.com/renovatebot/renovate",
+[2026-12-30T10:40:47.737Z]          "org.opencontainers.image.url": "https://renovatebot.com",
+[2026-12-30T10:40:47.737Z]          "org.opencontainers.image.version": "45.60.0"
+[2026-12-30T10:40:47.737Z]        }
+[2026-12-30T10:40:49.048Z] DEBUG: Skipping ghcr.io/renovatebot/renovate@pr31917 because major increment 31872 exceeds maxMajorIncrement 500 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.268Z] DEBUG: Not pinning the digest of ghcr.io/renovatebot/renovate because the manager cannot write it (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.273Z] DEBUG: getDigest(https://ghcr.io, renovatebot/renovate, 45.60.0) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.275Z] DEBUG: getDigest(https://ghcr.io, renovatebot/renovate, 45.60) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.281Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392, head) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.448Z] DEBUG: http cache: saving https://ghcr.io/v2/renovatebot/renovate/manifests/sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392 (etag="sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392", lastModified=undefined) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.449Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, 45.60.0, head) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.449Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392, head) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.517Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, 45.60, head) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.641Z] DEBUG: http cache: saving https://ghcr.io/v2/renovatebot/renovate/manifests/45.60.0 (etag="sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767", lastModified=undefined) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.641Z] DEBUG: Got docker digest sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.645Z] DEBUG: getDigest(https://ghcr.io, renovatebot/renovate, 45.57.0) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.645Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392, head) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.649Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, 45.57.0, head) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.760Z] DEBUG: http cache: saving https://ghcr.io/v2/renovatebot/renovate/manifests/45.60 (etag="sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767", lastModified=undefined) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.760Z] DEBUG: Got docker digest sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.763Z] DEBUG: getDigest(https://ghcr.io, renovatebot/renovate, 45.57) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.763Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392, head) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.825Z] DEBUG: getManifestResponse(https://ghcr.io, renovatebot/renovate, 45.57, head) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.834Z] DEBUG: http cache: saving https://ghcr.io/v2/renovatebot/renovate/manifests/45.57.0 (etag="sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392", lastModified=undefined) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.834Z] DEBUG: Got docker digest sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392 (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.999Z] DEBUG: http cache: saving https://ghcr.io/v2/renovatebot/renovate/manifests/45.57 (etag="sha256:d45927a3c39596a607d78a758bbf3aaa65689d1e7f9da6dd7782e3361c320cf9", lastModified=undefined) (repository=idelsink/renovate-runner)
+[2026-12-30T10:40:49.999Z] DEBUG: Got docker digest sha256:d45927a3c39596a607d78a758bbf3aaa65689d1e7f9da6dd7782e3361c320cf9 (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.322Z] DEBUG: PackageFiles.add() - Package file saved for base branch (repository=idelsink/renovate-runner, baseBranch=main)
+[2026-12-30T10:41:25.322Z] DEBUG: Package releases lookups complete (repository=idelsink/renovate-runner, baseBranch=main)
+[2026-12-30T10:41:25.323Z] DEBUG: LibYears: no currentVersionTimestamp for ghcr.io/renovatebot/renovate (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.324Z] DEBUG: Repository libYears (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.324Z]        "libYears": {
+[2026-12-30T10:41:25.324Z]          "managers": {
+[2026-12-30T10:41:25.324Z]            "github-actions": 0,
+[2026-12-30T10:41:25.324Z]            "mise": 0,
+[2026-12-30T10:41:25.324Z]            "npm": 0.0050369683536276005,
+[2026-12-30T10:41:25.324Z]            "regex": 0.009773428272450533,
+[2026-12-30T10:41:25.324Z]            "renovate-config": 0
+[2026-12-30T10:41:25.324Z]          },
+[2026-12-30T10:41:25.324Z]          "total": 0.009773428272450533
+[2026-12-30T10:41:25.324Z]        },
+[2026-12-30T10:41:25.324Z]        "dependencyStatus": {"outdated": 4, "total": 27}
+[2026-12-30T10:41:25.325Z] DEBUG: branchifyUpgrades (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.491Z] DEBUG: detectSemanticCommits() (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.491Z] DEBUG: semanticCommits: returning "enabled" from cache (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.494Z] DEBUG: 13 flattened updates found: renovate, ghcr.io/renovatebot/renovate, ghcr.io/renovatebot/renovate, ghcr.io/renovatebot/renovate, ghcr.io/renovatebot/renovate, ghcr.io/renovatebot/renovate, ghcr.io/renovatebot/renovate, ghcr.io/renovatebot/renovate, renovatebot/renovate, renovate (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.495Z] DEBUG: Returning 2 branch(es) (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.495Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:25.500Z]  INFO: Ignoring upgrade collision (repository=idelsink/renovate-runner, packageFile=default.json, branch=renovate/renovate)
+[2026-12-30T10:41:25.500Z]        "manager": "regex",
+[2026-12-30T10:41:25.500Z]        "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.500Z]        "currentValue": "45.57",
+[2026-12-30T10:41:25.500Z]        "previousNewValue": "45.60",
+[2026-12-30T10:41:25.500Z]        "thisNewValue": "45.57"
+[2026-12-30T10:41:25.500Z]  INFO: Ignoring upgrade collision (repository=idelsink/renovate-runner, packageFile=default.json, branch=renovate/renovate)
+[2026-12-30T10:41:25.500Z]        "manager": "regex",
+[2026-12-30T10:41:25.500Z]        "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.500Z]        "currentValue": "45.57",
+[2026-12-30T10:41:25.500Z]        "previousNewValue": "45.60",
+[2026-12-30T10:41:25.500Z]        "thisNewValue": "45.57"
+[2026-12-30T10:41:25.500Z] DEBUG: Branch is not pending, removing pending upgrades (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:25.511Z] DEBUG: config.repoIsOnboarded=true (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.520Z] DEBUG: packageFiles with updates (repository=idelsink/renovate-runner, baseBranch=main)
+[2026-12-30T10:41:25.520Z]        "config": {
+[2026-12-30T10:41:25.520Z]          "github-actions": [
+[2026-12-30T10:41:25.520Z]            {
+[2026-12-30T10:41:25.520Z]              "deps": [
+[2026-12-30T10:41:25.520Z]                {
+[2026-12-30T10:41:25.520Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.520Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.520Z]                  "currentDigest": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+[2026-12-30T10:41:25.520Z]                  "currentValue": "v7.0.1",
+[2026-12-30T10:41:25.520Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.520Z]                  "depName": "actions/checkout",
+[2026-12-30T10:41:25.520Z]                  "depType": "action",
+[2026-12-30T10:41:25.520Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.520Z]                  "packageName": "actions/checkout",
+[2026-12-30T10:41:25.520Z]                  "replaceString": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1",
+[2026-12-30T10:41:25.520Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.520Z]                  "updates": [],
+[2026-12-30T10:41:25.520Z]                  "warnings": [],
+[2026-12-30T10:41:25.520Z]                  "sourceUrl": "https://github.com/actions/checkout",
+[2026-12-30T10:41:25.520Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.520Z]                  "currentVersion": "v7.0.1",
+[2026-12-30T10:41:25.520Z]                  "currentVersionTimestamp": "2026-07-20T15:10:05.000Z",
+[2026-12-30T10:41:25.521Z]                  "currentVersionAgeInDays": 162,
+[2026-12-30T10:41:25.521Z]                  "fixedVersion": "v7.0.1"
+[2026-12-30T10:41:25.521Z]                },
+[2026-12-30T10:41:25.521Z]                {
+[2026-12-30T10:41:25.521Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.521Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.521Z]                  "currentDigest": "52c224d3fd1306f28093070a2459b5ad26d3fcf7",
+[2026-12-30T10:41:25.521Z]                  "currentValue": "v5.8.0",
+[2026-12-30T10:41:25.521Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.521Z]                  "depName": "jdx/mise-action",
+[2026-12-30T10:41:25.521Z]                  "depType": "action",
+[2026-12-30T10:41:25.521Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.521Z]                  "packageName": "jdx/mise-action",
+[2026-12-30T10:41:25.521Z]                  "replaceString": "jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0",
+[2026-12-30T10:41:25.521Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.521Z]                  "updates": [],
+[2026-12-30T10:41:25.521Z]                  "warnings": [],
+[2026-12-30T10:41:25.521Z]                  "sourceUrl": "https://github.com/jdx/mise-action",
+[2026-12-30T10:41:25.521Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.521Z]                  "mostRecentTimestamp": "2026-12-28T20:30:48.000Z",
+[2026-12-30T10:41:25.521Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.521Z]                  "currentVersion": "v5.8.0",
+[2026-12-30T10:41:25.521Z]                  "currentVersionTimestamp": "2026-12-28T20:30:48.000Z",
+[2026-12-30T10:41:25.521Z]                  "currentVersionAgeInDays": 1,
+[2026-12-30T10:41:25.521Z]                  "fixedVersion": "v5.8.0"
+[2026-12-30T10:41:25.521Z]                },
+[2026-12-30T10:41:25.521Z]                {
+[2026-12-30T10:41:25.521Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.521Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.521Z]                  "currentDigest": "ba8f12b1ba51822476f48735ae8e6308bd9f8be6",
+[2026-12-30T10:41:25.521Z]                  "currentValue": "v7.3.1",
+[2026-12-30T10:41:25.521Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.521Z]                  "depName": "stefanzweifel/git-auto-commit-action",
+[2026-12-30T10:41:25.521Z]                  "depType": "action",
+[2026-12-30T10:41:25.521Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.521Z]                  "packageName": "stefanzweifel/git-auto-commit-action",
+[2026-12-30T10:41:25.521Z]                  "replaceString": "stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1",
+[2026-12-30T10:41:25.521Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.521Z]                  "updates": [],
+[2026-12-30T10:41:25.521Z]                  "warnings": [],
+[2026-12-30T10:41:25.521Z]                  "sourceUrl": "https://github.com/stefanzweifel/git-auto-commit-action",
+[2026-12-30T10:41:25.521Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.521Z]                  "currentVersion": "v7.3.1",
+[2026-12-30T10:41:25.521Z]                  "currentVersionTimestamp": "2026-12-09T08:01:16.000Z",
+[2026-12-30T10:41:25.521Z]                  "currentVersionAgeInDays": 21,
+[2026-12-30T10:41:25.521Z]                  "fixedVersion": "v7.3.1"
+[2026-12-30T10:41:25.521Z]                },
+[2026-12-30T10:41:25.521Z]                {
+[2026-12-30T10:41:25.521Z]                  "autoReplaceStringTemplate": "{{depName}}-{{newValue}}",
+[2026-12-30T10:41:25.521Z]                  "currentValue": "26.04",
+[2026-12-30T10:41:25.521Z]                  "datasource": "github-runners",
+[2026-12-30T10:41:25.521Z]                  "depName": "ubuntu",
+[2026-12-30T10:41:25.521Z]                  "depType": "github-runner",
+[2026-12-30T10:41:25.521Z]                  "packageName": "ubuntu",
+[2026-12-30T10:41:25.521Z]                  "replaceString": "ubuntu-26.04",
+[2026-12-30T10:41:25.521Z]                  "updates": [],
+[2026-12-30T10:41:25.521Z]                  "versioning": "docker",
+[2026-12-30T10:41:25.521Z]                  "warnings": [],
+[2026-12-30T10:41:25.521Z]                  "sourceUrl": "https://github.com/actions/runner-images",
+[2026-12-30T10:41:25.521Z]                  "mostRecentTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.521Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.521Z]                  "currentVersion": "26.04",
+[2026-12-30T10:41:25.521Z]                  "currentVersionTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.521Z]                  "currentVersionAgeInDays": 104,
+[2026-12-30T10:41:25.521Z]                  "fixedVersion": "26.04"
+[2026-12-30T10:41:25.521Z]                },
+[2026-12-30T10:41:25.521Z]                {
+[2026-12-30T10:41:25.521Z]                  "currentValue": "2026.12.21",
+[2026-12-30T10:41:25.521Z]                  "datasource": "github-release-attachments",
+[2026-12-30T10:41:25.521Z]                  "depName": "jdx/mise",
+[2026-12-30T10:41:25.521Z]                  "depType": "uses-with",
+[2026-12-30T10:41:25.521Z]                  "packageName": "jdx/mise",
+[2026-12-30T10:41:25.521Z]                  "updates": [],
+[2026-12-30T10:41:25.521Z]                  "versioning": "semver-coerced",
+[2026-12-30T10:41:25.521Z]                  "warnings": [],
+[2026-12-30T10:41:25.521Z]                  "sourceUrl": "https://github.com/jdx/mise",
+[2026-12-30T10:41:25.521Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.521Z]                  "mostRecentTimestamp": "2026-12-28T11:33:57.000Z",
+[2026-12-30T10:41:25.521Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.521Z]                  "currentVersion": "v2026.12.21",
+[2026-12-30T10:41:25.521Z]                  "currentVersionTimestamp": "2026-12-28T11:33:57.000Z",
+[2026-12-30T10:41:25.521Z]                  "currentVersionAgeInDays": 1,
+[2026-12-30T10:41:25.521Z]                  "fixedVersion": "2026.12.21"
+[2026-12-30T10:41:25.521Z]                }
+[2026-12-30T10:41:25.521Z]              ],
+[2026-12-30T10:41:25.521Z]              "packageFile": ".github/workflows/mise-lockfile-sync.yml"
+[2026-12-30T10:41:25.521Z]            },
+[2026-12-30T10:41:25.521Z]            {
+[2026-12-30T10:41:25.521Z]              "deps": [
+[2026-12-30T10:41:25.521Z]                {
+[2026-12-30T10:41:25.521Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.521Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.521Z]                  "currentDigest": "acaece7d8da19e4b5d04e168913c70a76932682e",
+[2026-12-30T10:41:25.521Z]                  "currentValue": "v3.5.0",
+[2026-12-30T10:41:25.521Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.521Z]                  "depName": "actions/create-github-app-token",
+[2026-12-30T10:41:25.521Z]                  "depType": "action",
+[2026-12-30T10:41:25.521Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.521Z]                  "packageName": "actions/create-github-app-token",
+[2026-12-30T10:41:25.521Z]                  "replaceString": "actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0",
+[2026-12-30T10:41:25.521Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.521Z]                  "updates": [],
+[2026-12-30T10:41:25.521Z]                  "warnings": [],
+[2026-12-30T10:41:25.521Z]                  "sourceUrl": "https://github.com/actions/create-github-app-token",
+[2026-12-30T10:41:25.521Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.521Z]                  "currentVersion": "v3.5.0",
+[2026-12-30T10:41:25.521Z]                  "currentVersionTimestamp": "2026-12-18T16:07:11.000Z",
+[2026-12-30T10:41:25.521Z]                  "currentVersionAgeInDays": 11,
+[2026-12-30T10:41:25.521Z]                  "fixedVersion": "v3.5.0"
+[2026-12-30T10:41:25.521Z]                },
+[2026-12-30T10:41:25.521Z]                {
+[2026-12-30T10:41:25.521Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.521Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.521Z]                  "currentDigest": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+[2026-12-30T10:41:25.521Z]                  "currentValue": "v9.0.0",
+[2026-12-30T10:41:25.521Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.521Z]                  "depName": "actions/github-script",
+[2026-12-30T10:41:25.521Z]                  "depType": "action",
+[2026-12-30T10:41:25.521Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.521Z]                  "packageName": "actions/github-script",
+[2026-12-30T10:41:25.521Z]                  "replaceString": "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0",
+[2026-12-30T10:41:25.521Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.521Z]                  "updates": [],
+[2026-12-30T10:41:25.521Z]                  "warnings": [],
+[2026-12-30T10:41:25.521Z]                  "sourceUrl": "https://github.com/actions/github-script",
+[2026-12-30T10:41:25.521Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.521Z]                  "currentVersion": "v9.0.0",
+[2026-12-30T10:41:25.521Z]                  "currentVersionTimestamp": "2026-04-09T22:44:58.000Z",
+[2026-12-30T10:41:25.521Z]                  "currentVersionAgeInDays": 264,
+[2026-12-30T10:41:25.521Z]                  "fixedVersion": "v9.0.0"
+[2026-12-30T10:41:25.521Z]                },
+[2026-12-30T10:41:25.521Z]                {
+[2026-12-30T10:41:25.521Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.521Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.521Z]                  "currentDigest": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+[2026-12-30T10:41:25.521Z]                  "currentValue": "v7.0.1",
+[2026-12-30T10:41:25.521Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.521Z]                  "depName": "actions/checkout",
+[2026-12-30T10:41:25.521Z]                  "depType": "action",
+[2026-12-30T10:41:25.521Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.521Z]                  "packageName": "actions/checkout",
+[2026-12-30T10:41:25.521Z]                  "replaceString": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1",
+[2026-12-30T10:41:25.521Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/checkout",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v7.0.1",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-07-20T15:10:05.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 162,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v7.0.1"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "acaece7d8da19e4b5d04e168913c70a76932682e",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v3.5.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/create-github-app-token",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/create-github-app-token",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/create-github-app-token",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v3.5.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-12-18T16:07:11.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 11,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v3.5.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-04-09T22:44:58.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 264,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v9.0.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "acaece7d8da19e4b5d04e168913c70a76932682e",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v3.5.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/create-github-app-token",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/create-github-app-token",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/create-github-app-token",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v3.5.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-12-18T16:07:11.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 11,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v3.5.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-04-09T22:44:58.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 264,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v9.0.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}/restore@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v6.1.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/cache",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/cache",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/cache",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v6.1.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-06-26T19:17:06.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 186,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v6.1.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-04-09T22:44:58.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 264,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v9.0.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-04-09T22:44:58.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 264,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v9.0.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-04-09T22:44:58.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 264,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v9.0.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/github-script",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v9.0.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-04-09T22:44:58.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 264,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v9.0.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "ba8f12b1ba51822476f48735ae8e6308bd9f8be6",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v7.3.1",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "stefanzweifel/git-auto-commit-action",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "stefanzweifel/git-auto-commit-action",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/stefanzweifel/git-auto-commit-action",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v7.3.1",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-12-09T08:01:16.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 21,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v7.3.1"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}/save@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.522Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.522Z]                  "currentDigest": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "v6.1.0",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.522Z]                  "depName": "actions/cache",
+[2026-12-30T10:41:25.522Z]                  "depType": "action",
+[2026-12-30T10:41:25.522Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.522Z]                  "packageName": "actions/cache",
+[2026-12-30T10:41:25.522Z]                  "replaceString": "actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0",
+[2026-12-30T10:41:25.522Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.522Z]                  "updates": [],
+[2026-12-30T10:41:25.522Z]                  "warnings": [],
+[2026-12-30T10:41:25.522Z]                  "sourceUrl": "https://github.com/actions/cache",
+[2026-12-30T10:41:25.522Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.522Z]                  "currentVersion": "v6.1.0",
+[2026-12-30T10:41:25.522Z]                  "currentVersionTimestamp": "2026-06-26T19:17:06.000Z",
+[2026-12-30T10:41:25.522Z]                  "currentVersionAgeInDays": 186,
+[2026-12-30T10:41:25.522Z]                  "fixedVersion": "v6.1.0"
+[2026-12-30T10:41:25.522Z]                },
+[2026-12-30T10:41:25.522Z]                {
+[2026-12-30T10:41:25.522Z]                  "autoReplaceStringTemplate": "{{depName}}-{{newValue}}",
+[2026-12-30T10:41:25.522Z]                  "currentValue": "26.04",
+[2026-12-30T10:41:25.522Z]                  "datasource": "github-runners",
+[2026-12-30T10:41:25.522Z]                  "depName": "ubuntu",
+[2026-12-30T10:41:25.523Z]                  "depType": "github-runner",
+[2026-12-30T10:41:25.523Z]                  "packageName": "ubuntu",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "ubuntu-26.04",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "versioning": "docker",
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/actions/runner-images",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "26.04",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 104,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "26.04"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "autoReplaceStringTemplate": "{{depName}}-{{newValue}}",
+[2026-12-30T10:41:25.523Z]                  "currentValue": "26.04",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-runners",
+[2026-12-30T10:41:25.523Z]                  "depName": "ubuntu",
+[2026-12-30T10:41:25.523Z]                  "depType": "github-runner",
+[2026-12-30T10:41:25.523Z]                  "packageName": "ubuntu",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "ubuntu-26.04",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "versioning": "docker",
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/actions/runner-images",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "26.04",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 104,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "26.04"
+[2026-12-30T10:41:25.523Z]                }
+[2026-12-30T10:41:25.523Z]              ],
+[2026-12-30T10:41:25.523Z]              "packageFile": ".github/workflows/renovate.yaml"
+[2026-12-30T10:41:25.523Z]            },
+[2026-12-30T10:41:25.523Z]            {
+[2026-12-30T10:41:25.523Z]              "deps": [
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.523Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.523Z]                  "currentDigest": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+[2026-12-30T10:41:25.523Z]                  "currentValue": "v7.0.1",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.523Z]                  "depName": "actions/checkout",
+[2026-12-30T10:41:25.523Z]                  "depType": "action",
+[2026-12-30T10:41:25.523Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.523Z]                  "packageName": "actions/checkout",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1",
+[2026-12-30T10:41:25.523Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/actions/checkout",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "v7.0.1",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-07-20T15:10:05.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 162,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "v7.0.1"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.523Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.523Z]                  "currentDigest": "52c224d3fd1306f28093070a2459b5ad26d3fcf7",
+[2026-12-30T10:41:25.523Z]                  "currentValue": "v5.8.0",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.523Z]                  "depName": "jdx/mise-action",
+[2026-12-30T10:41:25.523Z]                  "depType": "action",
+[2026-12-30T10:41:25.523Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.523Z]                  "packageName": "jdx/mise-action",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0",
+[2026-12-30T10:41:25.523Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/jdx/mise-action",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-12-28T20:30:48.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "v5.8.0",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-12-28T20:30:48.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 1,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "v5.8.0"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "autoReplaceStringTemplate": "{{depName}}-{{newValue}}",
+[2026-12-30T10:41:25.523Z]                  "currentValue": "26.04",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-runners",
+[2026-12-30T10:41:25.523Z]                  "depName": "ubuntu",
+[2026-12-30T10:41:25.523Z]                  "depType": "github-runner",
+[2026-12-30T10:41:25.523Z]                  "packageName": "ubuntu",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "ubuntu-26.04",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "versioning": "docker",
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/actions/runner-images",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "26.04",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 104,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "26.04"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "currentValue": "2026.12.21",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-release-attachments",
+[2026-12-30T10:41:25.523Z]                  "depName": "jdx/mise",
+[2026-12-30T10:41:25.523Z]                  "depType": "uses-with",
+[2026-12-30T10:41:25.523Z]                  "packageName": "jdx/mise",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "versioning": "semver-coerced",
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/jdx/mise",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-12-28T11:33:57.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "v2026.12.21",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-12-28T11:33:57.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 1,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "2026.12.21"
+[2026-12-30T10:41:25.523Z]                }
+[2026-12-30T10:41:25.523Z]              ],
+[2026-12-30T10:41:25.523Z]              "packageFile": ".github/workflows/test.yml"
+[2026-12-30T10:41:25.523Z]            },
+[2026-12-30T10:41:25.523Z]            {
+[2026-12-30T10:41:25.523Z]              "deps": [
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.523Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.523Z]                  "currentDigest": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+[2026-12-30T10:41:25.523Z]                  "currentValue": "v7.0.1",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.523Z]                  "depName": "actions/checkout",
+[2026-12-30T10:41:25.523Z]                  "depType": "action",
+[2026-12-30T10:41:25.523Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.523Z]                  "packageName": "actions/checkout",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1",
+[2026-12-30T10:41:25.523Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/actions/checkout",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "v7.0.1",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-07-20T15:10:05.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 162,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "v7.0.1"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.523Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.523Z]                  "currentDigest": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
+[2026-12-30T10:41:25.523Z]                  "currentValue": "v0.36.0",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.523Z]                  "depName": "aquasecurity/trivy-action",
+[2026-12-30T10:41:25.523Z]                  "depType": "action",
+[2026-12-30T10:41:25.523Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.523Z]                  "packageName": "aquasecurity/trivy-action",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0",
+[2026-12-30T10:41:25.523Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/aquasecurity/trivy-action",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-04-22T09:29:59.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "v0.36.0",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-04-22T09:29:59.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 252,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "v0.36.0"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "autoReplaceStringTemplate": "{{depName}}@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.523Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.523Z]                  "currentDigest": "ed142fd0673e97e23eac54620cfb913e5ce36c25",
+[2026-12-30T10:41:25.523Z]                  "currentValue": "v0.36.0",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.523Z]                  "depName": "aquasecurity/trivy-action",
+[2026-12-30T10:41:25.523Z]                  "depType": "action",
+[2026-12-30T10:41:25.523Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.523Z]                  "packageName": "aquasecurity/trivy-action",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0",
+[2026-12-30T10:41:25.523Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/aquasecurity/trivy-action",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-04-22T09:29:59.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "v0.36.0",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-04-22T09:29:59.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 252,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "v0.36.0"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "autoReplaceStringTemplate": "{{depName}}/upload-sarif@{{#if newDigest}}{{newDigest}}{{#if newValue}} # {{newValue}}{{/if}}{{/if}}{{#unless newDigest}}{{newValue}}{{/unless}}",
+[2026-12-30T10:41:25.523Z]                  "commitMessageTopic": "{{{depName}}} action",
+[2026-12-30T10:41:25.523Z]                  "currentDigest": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
+[2026-12-30T10:41:25.523Z]                  "currentValue": "v4.39.7",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-tags",
+[2026-12-30T10:41:25.523Z]                  "depName": "github/codeql-action",
+[2026-12-30T10:41:25.523Z]                  "depType": "action",
+[2026-12-30T10:41:25.523Z]                  "digestManagedExternally": true,
+[2026-12-30T10:41:25.523Z]                  "packageName": "github/codeql-action",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7",
+[2026-12-30T10:41:25.523Z]                  "versioning": "regex:^v?(?<major>\\d+)(\\.(?<minor>\\d+)\\.(?<patch>\\d+))?$",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/github/codeql-action",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "v4.39.7",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-12-14T18:03:27.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 15,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "v4.39.7"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "autoReplaceStringTemplate": "{{depName}}-{{newValue}}",
+[2026-12-30T10:41:25.523Z]                  "currentValue": "26.04",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-runners",
+[2026-12-30T10:41:25.523Z]                  "depName": "ubuntu",
+[2026-12-30T10:41:25.523Z]                  "depType": "github-runner",
+[2026-12-30T10:41:25.523Z]                  "packageName": "ubuntu",
+[2026-12-30T10:41:25.523Z]                  "replaceString": "ubuntu-26.04",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "versioning": "docker",
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/actions/runner-images",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "26.04",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-09-17T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 104,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "26.04"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-releases",
+[2026-12-30T10:41:25.523Z]                  "depName": "aquasecurity/trivy",
+[2026-12-30T10:41:25.523Z]                  "depType": "uses-with",
+[2026-12-30T10:41:25.523Z]                  "packageName": "aquasecurity/trivy",
+[2026-12-30T10:41:25.523Z]                  "skipReason": "unspecified-version",
+[2026-12-30T10:41:25.523Z]                  "skipStage": "extract",
+[2026-12-30T10:41:25.523Z]                  "updates": []
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-releases",
+[2026-12-30T10:41:25.523Z]                  "depName": "aquasecurity/trivy",
+[2026-12-30T10:41:25.523Z]                  "depType": "uses-with",
+[2026-12-30T10:41:25.523Z]                  "packageName": "aquasecurity/trivy",
+[2026-12-30T10:41:25.523Z]                  "skipReason": "unspecified-version",
+[2026-12-30T10:41:25.523Z]                  "skipStage": "extract",
+[2026-12-30T10:41:25.523Z]                  "updates": []
+[2026-12-30T10:41:25.523Z]                }
+[2026-12-30T10:41:25.523Z]              ],
+[2026-12-30T10:41:25.523Z]              "packageFile": ".github/workflows/trivy.yml"
+[2026-12-30T10:41:25.523Z]            }
+[2026-12-30T10:41:25.523Z]          ],
+[2026-12-30T10:41:25.523Z]          "mise": [
+[2026-12-30T10:41:25.523Z]            {
+[2026-12-30T10:41:25.523Z]              "deps": [
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "currentValue": "0.2.99",
+[2026-12-30T10:41:25.523Z]                  "datasource": "github-releases",
+[2026-12-30T10:41:25.523Z]                  "depName": "act",
+[2026-12-30T10:41:25.523Z]                  "depType": "tools",
+[2026-12-30T10:41:25.523Z]                  "extractVersion": "^v(?<version>\\S+)",
+[2026-12-30T10:41:25.523Z]                  "lockedVersion": "0.2.99",
+[2026-12-30T10:41:25.523Z]                  "packageName": "nektos/act",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "versioning": "semver-coerced",
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/nektos/act",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-11-28T00:03:44.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "0.2.99",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-11-28T00:03:44.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 32,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "0.2.99"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "currentValue": "26.15.1",
+[2026-12-30T10:41:25.523Z]                  "datasource": "node-version",
+[2026-12-30T10:41:25.523Z]                  "depName": "node",
+[2026-12-30T10:41:25.523Z]                  "depType": "tools",
+[2026-12-30T10:41:25.523Z]                  "lockedVersion": "26.15.1",
+[2026-12-30T10:41:25.523Z]                  "packageName": "node",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "versioning": "node",
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/nodejs/node",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://nodejs.org/dist",
+[2026-12-30T10:41:25.523Z]                  "homepage": "https://nodejs.org",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-12-23T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "26.15.1",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-12-17T00:00:00.000Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 13,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "26.15.1"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "currentValue": "4.177.0",
+[2026-12-30T10:41:25.523Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.523Z]                  "depName": "wrangler",
+[2026-12-30T10:41:25.523Z]                  "depType": "tools",
+[2026-12-30T10:41:25.523Z]                  "lockedVersion": "4.177.0",
+[2026-12-30T10:41:25.523Z]                  "packageName": "wrangler",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/cloudflare/workers-sdk",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-30T10:41:25.523Z]                  "sourceDirectory": "packages/wrangler",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-12-22T14:37:25.998Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "4.177.0",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-12-22T14:37:25.998Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 7,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "4.177.0"
+[2026-12-30T10:41:25.523Z]                }
+[2026-12-30T10:41:25.523Z]              ],
+[2026-12-30T10:41:25.523Z]              "lockFiles": ["mise.lock"],
+[2026-12-30T10:41:25.523Z]              "packageFile": "mise.toml",
+[2026-12-30T10:41:25.523Z]              "sharedConstraintsScope": {
+[2026-12-30T10:41:25.523Z]                "constraints": {"node": {"depName": "node", "value": "26.15.1"}},
+[2026-12-30T10:41:25.523Z]                "directory": "",
+[2026-12-30T10:41:25.523Z]                "precedence": 7
+[2026-12-30T10:41:25.523Z]              }
+[2026-12-30T10:41:25.523Z]            }
+[2026-12-30T10:41:25.523Z]          ],
+[2026-12-30T10:41:25.523Z]          "npm": [
+[2026-12-30T10:41:25.523Z]            {
+[2026-12-30T10:41:25.523Z]              "deps": [
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "currentValue": "1.7.2",
+[2026-12-30T10:41:25.523Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.523Z]                  "depName": "dedent",
+[2026-12-30T10:41:25.523Z]                  "depType": "devDependencies",
+[2026-12-30T10:41:25.523Z]                  "lockedVersion": "1.7.2",
+[2026-12-30T10:41:25.523Z]                  "packageName": "dedent",
+[2026-12-30T10:41:25.523Z]                  "prettyDepType": "devDependency",
+[2026-12-30T10:41:25.523Z]                  "updates": [],
+[2026-12-30T10:41:25.523Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.523Z]                  "warnings": [],
+[2026-12-30T10:41:25.523Z]                  "sourceUrl": "https://github.com/dmnd/dedent",
+[2026-12-30T10:41:25.523Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-30T10:41:25.523Z]                  "mostRecentTimestamp": "2026-03-01T16:03:38.941Z",
+[2026-12-30T10:41:25.523Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.523Z]                  "currentVersion": "1.7.2",
+[2026-12-30T10:41:25.523Z]                  "currentVersionTimestamp": "2026-03-01T16:03:38.941Z",
+[2026-12-30T10:41:25.523Z]                  "currentVersionAgeInDays": 303,
+[2026-12-30T10:41:25.523Z]                  "fixedVersion": "1.7.2"
+[2026-12-30T10:41:25.523Z]                },
+[2026-12-30T10:41:25.523Z]                {
+[2026-12-30T10:41:25.523Z]                  "currentValue": "2.2.3",
+[2026-12-30T10:41:25.523Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.523Z]                  "depName": "json5",
+[2026-12-30T10:41:25.523Z]                  "depType": "devDependencies",
+[2026-12-30T10:41:25.524Z]                  "lockedVersion": "2.2.3",
+[2026-12-30T10:41:25.524Z]                  "packageName": "json5",
+[2026-12-30T10:41:25.524Z]                  "prettyDepType": "devDependency",
+[2026-12-30T10:41:25.524Z]                  "updates": [],
+[2026-12-30T10:41:25.524Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.524Z]                  "warnings": [],
+[2026-12-30T10:41:25.524Z]                  "sourceUrl": "https://github.com/json5/json5",
+[2026-12-30T10:41:25.524Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-30T10:41:25.524Z]                  "homepage": "http://json5.org/",
+[2026-12-30T10:41:25.524Z]                  "mostRecentTimestamp": "2022-12-31T17:11:32.047Z",
+[2026-12-30T10:41:25.524Z]                  "isAbandoned": true,
+[2026-12-30T10:41:25.524Z]                  "currentVersion": "2.2.3",
+[2026-12-30T10:41:25.524Z]                  "currentVersionTimestamp": "2022-12-31T17:11:32.047Z",
+[2026-12-30T10:41:25.524Z]                  "currentVersionAgeInDays": 1459,
+[2026-12-30T10:41:25.524Z]                  "fixedVersion": "2.2.3"
+[2026-12-30T10:41:25.524Z]                },
+[2026-12-30T10:41:25.524Z]                {
+[2026-12-30T10:41:25.524Z]                  "currentValue": "45.53.0",
+[2026-12-30T10:41:25.524Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.524Z]                  "depName": "renovate",
+[2026-12-30T10:41:25.524Z]                  "depType": "devDependencies",
+[2026-12-30T10:41:25.524Z]                  "lockedVersion": "45.53.0",
+[2026-12-30T10:41:25.524Z]                  "packageName": "renovate",
+[2026-12-30T10:41:25.524Z]                  "prettyDepType": "devDependency",
+[2026-12-30T10:41:25.524Z]                  "updates": [
+[2026-12-30T10:41:25.524Z]                    {
+[2026-12-30T10:41:25.524Z]                      "bucket": "non-major",
+[2026-12-30T10:41:25.524Z]                      "newVersion": "45.56.0",
+[2026-12-30T10:41:25.524Z]                      "newValue": "45.56.0",
+[2026-12-30T10:41:25.524Z]                      "hasAttestation": true,
+[2026-12-30T10:41:25.524Z]                      "downloadUrl": "https://registry.npmjs.org/renovate/-/renovate-45.56.0.tgz",
+[2026-12-30T10:41:25.524Z]                      "newDigest": "sha512-IYcO2VPnd+eD/iAN+lZ/xOmbMeUzD0hC32vT7P7Zzt0rQvWV+xbpN9yy5XMNiVSPBgNJVnTzHL3N0HODonTrFA==",
+[2026-12-30T10:41:25.524Z]                      "releaseTimestamp": "2026-12-27T10:06:49.441Z",
+[2026-12-30T10:41:25.524Z]                      "newVersionAgeInDays": 3,
+[2026-12-30T10:41:25.524Z]                      "newMajor": 45,
+[2026-12-30T10:41:25.524Z]                      "newMinor": 56,
+[2026-12-30T10:41:25.524Z]                      "newPatch": 0,
+[2026-12-30T10:41:25.524Z]                      "updateType": "minor",
+[2026-12-30T10:41:25.524Z]                      "isBreaking": false,
+[2026-12-30T10:41:25.524Z]                      "pendingVersions": [
+[2026-12-30T10:41:25.524Z]                        "45.56.1",
+[2026-12-30T10:41:25.524Z]                        "45.56.2",
+[2026-12-30T10:41:25.524Z]                        "45.56.3",
+[2026-12-30T10:41:25.524Z]                        "45.56.4",
+[2026-12-30T10:41:25.524Z]                        "45.57.0",
+[2026-12-30T10:41:25.524Z]                        "45.57.1",
+[2026-12-30T10:41:25.524Z]                        "45.57.2",
+[2026-12-30T10:41:25.524Z]                        "45.57.3",
+[2026-12-30T10:41:25.524Z]                        "45.58.0",
+[2026-12-30T10:41:25.524Z]                        "45.58.1",
+[2026-12-30T10:41:25.524Z]                        "45.58.2",
+[2026-12-30T10:41:25.524Z]                        "45.59.0",
+[2026-12-30T10:41:25.524Z]                        "45.59.1",
+[2026-12-30T10:41:25.524Z]                        "45.60.0"
+[2026-12-30T10:41:25.524Z]                      ],
+[2026-12-30T10:41:25.524Z]                      "libYears": 0.0050369683536276005,
+[2026-12-30T10:41:25.524Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.524Z]                    }
+[2026-12-30T10:41:25.524Z]                  ],
+[2026-12-30T10:41:25.524Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.524Z]                  "warnings": [],
+[2026-12-30T10:41:25.524Z]                  "sourceUrl": "https://github.com/renovatebot/renovate",
+[2026-12-30T10:41:25.524Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-30T10:41:25.524Z]                  "homepage": "https://renovatebot.com",
+[2026-12-30T10:41:25.524Z]                  "currentVersion": "45.53.0",
+[2026-12-30T10:41:25.524Z]                  "currentVersionTimestamp": "2026-12-25T13:59:23.607Z",
+[2026-12-30T10:41:25.524Z]                  "currentVersionAgeInDays": 4,
+[2026-12-30T10:41:25.524Z]                  "isSingleVersion": true,
+[2026-12-30T10:41:25.524Z]                  "fixedVersion": "45.53.0"
+[2026-12-30T10:41:25.524Z]                },
+[2026-12-30T10:41:25.524Z]                {
+[2026-12-30T10:41:25.524Z]                  "commitMessageTopic": "Node.js",
+[2026-12-30T10:41:25.524Z]                  "currentValue": ">=22.12.0",
+[2026-12-30T10:41:25.524Z]                  "datasource": "node-version",
+[2026-12-30T10:41:25.524Z]                  "depName": "node",
+[2026-12-30T10:41:25.524Z]                  "depType": "engines",
+[2026-12-30T10:41:25.524Z]                  "packageName": "node",
+[2026-12-30T10:41:25.524Z]                  "prettyDepType": "engine",
+[2026-12-30T10:41:25.524Z]                  "updates": [],
+[2026-12-30T10:41:25.524Z]                  "versioning": "node",
+[2026-12-30T10:41:25.524Z]                  "warnings": [],
+[2026-12-30T10:41:25.524Z]                  "sourceUrl": "https://github.com/nodejs/node",
+[2026-12-30T10:41:25.524Z]                  "registryUrl": "https://nodejs.org/dist",
+[2026-12-30T10:41:25.524Z]                  "homepage": "https://nodejs.org",
+[2026-12-30T10:41:25.524Z]                  "mostRecentTimestamp": "2026-12-23T00:00:00.000Z",
+[2026-12-30T10:41:25.524Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.524Z]                  "currentVersion": "v26.15.1",
+[2026-12-30T10:41:25.524Z]                  "currentVersionTimestamp": "2026-12-17T00:00:00.000Z",
+[2026-12-30T10:41:25.524Z]                  "currentVersionAgeInDays": 13
+[2026-12-30T10:41:25.524Z]                }
+[2026-12-30T10:41:25.524Z]              ],
+[2026-12-30T10:41:25.524Z]              "extractedConstraints": {"node": ">=22.12.0", "npm": ">=7"},
+[2026-12-30T10:41:25.524Z]              "lockFiles": ["package-lock.json"],
+[2026-12-30T10:41:25.524Z]              "managerData": {
+[2026-12-30T10:41:25.524Z]                "hasPackageManager": false,
+[2026-12-30T10:41:25.524Z]                "npmLock": "package-lock.json",
+[2026-12-30T10:41:25.524Z]                "npmrcFileName": null,
+[2026-12-30T10:41:25.524Z]                "yarnZeroInstall": false
+[2026-12-30T10:41:25.524Z]              },
+[2026-12-30T10:41:25.524Z]              "packageFile": "package.json",
+[2026-12-30T10:41:25.524Z]              "skipInstalls": true
+[2026-12-30T10:41:25.524Z]            },
+[2026-12-30T10:41:25.524Z]            {
+[2026-12-30T10:41:25.524Z]              "deps": [
+[2026-12-30T10:41:25.524Z]                {
+[2026-12-30T10:41:25.524Z]                  "currentValue": "^8.2.0",
+[2026-12-30T10:41:25.524Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.524Z]                  "depName": "@octokit/auth-app",
+[2026-12-30T10:41:25.524Z]                  "depType": "dependencies",
+[2026-12-30T10:41:25.524Z]                  "lockedVersion": "8.3.1",
+[2026-12-30T10:41:25.524Z]                  "packageName": "@octokit/auth-app",
+[2026-12-30T10:41:25.524Z]                  "prettyDepType": "dependency",
+[2026-12-30T10:41:25.524Z]                  "updates": [],
+[2026-12-30T10:41:25.524Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.524Z]                  "warnings": [],
+[2026-12-30T10:41:25.524Z]                  "sourceUrl": "https://github.com/octokit/auth-app.js",
+[2026-12-30T10:41:25.524Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-30T10:41:25.524Z]                  "mostRecentTimestamp": "2026-09-01T20:19:53.514Z",
+[2026-12-30T10:41:25.524Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.524Z]                  "currentVersion": "8.3.1",
+[2026-12-30T10:41:25.524Z]                  "currentVersionTimestamp": "2026-09-01T20:19:53.514Z",
+[2026-12-30T10:41:25.524Z]                  "currentVersionAgeInDays": 119,
+[2026-12-30T10:41:25.524Z]                  "fixedVersion": "8.3.1"
+[2026-12-30T10:41:25.524Z]                },
+[2026-12-30T10:41:25.524Z]                {
+[2026-12-30T10:41:25.524Z]                  "currentValue": "^7.0.6",
+[2026-12-30T10:41:25.524Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.524Z]                  "depName": "@octokit/core",
+[2026-12-30T10:41:25.524Z]                  "depType": "dependencies",
+[2026-12-30T10:41:25.524Z]                  "lockedVersion": "7.0.8",
+[2026-12-30T10:41:25.524Z]                  "packageName": "@octokit/core",
+[2026-12-30T10:41:25.524Z]                  "prettyDepType": "dependency",
+[2026-12-30T10:41:25.524Z]                  "updates": [],
+[2026-12-30T10:41:25.524Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.524Z]                  "warnings": [],
+[2026-12-30T10:41:25.524Z]                  "sourceUrl": "https://github.com/octokit/core.js",
+[2026-12-30T10:41:25.524Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-30T10:41:25.524Z]                  "mostRecentTimestamp": "2026-08-30T21:28:55.666Z",
+[2026-12-30T10:41:25.524Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.524Z]                  "currentVersion": "7.0.8",
+[2026-12-30T10:41:25.524Z]                  "currentVersionTimestamp": "2026-08-30T21:28:55.666Z",
+[2026-12-30T10:41:25.524Z]                  "currentVersionAgeInDays": 121,
+[2026-12-30T10:41:25.524Z]                  "fixedVersion": "7.0.8"
+[2026-12-30T10:41:25.524Z]                },
+[2026-12-30T10:41:25.524Z]                {
+[2026-12-30T10:41:25.524Z]                  "currentValue": "^6.0.0",
+[2026-12-30T10:41:25.524Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.524Z]                  "depName": "@octokit/webhooks-methods",
+[2026-12-30T10:41:25.524Z]                  "depType": "dependencies",
+[2026-12-30T10:41:25.524Z]                  "lockedVersion": "6.0.0",
+[2026-12-30T10:41:25.524Z]                  "packageName": "@octokit/webhooks-methods",
+[2026-12-30T10:41:25.524Z]                  "prettyDepType": "dependency",
+[2026-12-30T10:41:25.524Z]                  "updates": [],
+[2026-12-30T10:41:25.524Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.524Z]                  "warnings": [],
+[2026-12-30T10:41:25.524Z]                  "sourceUrl": "https://github.com/octokit/webhooks-methods.js",
+[2026-12-30T10:41:25.524Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-30T10:41:25.524Z]                  "mostRecentTimestamp": "2025-05-20T15:41:37.592Z",
+[2026-12-30T10:41:25.524Z]                  "isAbandoned": true,
+[2026-12-30T10:41:25.524Z]                  "currentVersion": "6.0.0",
+[2026-12-30T10:41:25.524Z]                  "currentVersionTimestamp": "2025-05-20T15:41:37.592Z",
+[2026-12-30T10:41:25.524Z]                  "currentVersionAgeInDays": 588,
+[2026-12-30T10:41:25.524Z]                  "fixedVersion": "6.0.0"
+[2026-12-30T10:41:25.524Z]                },
+[2026-12-30T10:41:25.524Z]                {
+[2026-12-30T10:41:25.524Z]                  "currentValue": "4.177.0",
+[2026-12-30T10:41:25.524Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.524Z]                  "depName": "wrangler",
+[2026-12-30T10:41:25.524Z]                  "depType": "devDependencies",
+[2026-12-30T10:41:25.524Z]                  "lockedVersion": "4.177.0",
+[2026-12-30T10:41:25.524Z]                  "packageName": "wrangler",
+[2026-12-30T10:41:25.524Z]                  "prettyDepType": "devDependency",
+[2026-12-30T10:41:25.524Z]                  "updates": [],
+[2026-12-30T10:41:25.524Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.524Z]                  "warnings": [],
+[2026-12-30T10:41:25.524Z]                  "sourceUrl": "https://github.com/cloudflare/workers-sdk",
+[2026-12-30T10:41:25.524Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-30T10:41:25.524Z]                  "sourceDirectory": "packages/wrangler",
+[2026-12-30T10:41:25.524Z]                  "mostRecentTimestamp": "2026-12-22T14:37:25.998Z",
+[2026-12-30T10:41:25.524Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.524Z]                  "currentVersion": "4.177.0",
+[2026-12-30T10:41:25.524Z]                  "currentVersionTimestamp": "2026-12-22T14:37:25.998Z",
+[2026-12-30T10:41:25.524Z]                  "currentVersionAgeInDays": 7,
+[2026-12-30T10:41:25.524Z]                  "fixedVersion": "4.177.0"
+[2026-12-30T10:41:25.524Z]                }
+[2026-12-30T10:41:25.524Z]              ],
+[2026-12-30T10:41:25.524Z]              "extractedConstraints": {"npm": ">=7"},
+[2026-12-30T10:41:25.524Z]              "lockFiles": ["webhook/package-lock.json"],
+[2026-12-30T10:41:25.524Z]              "managerData": {
+[2026-12-30T10:41:25.524Z]                "hasPackageManager": false,
+[2026-12-30T10:41:25.524Z]                "npmLock": "webhook/package-lock.json",
+[2026-12-30T10:41:25.524Z]                "npmrcFileName": null,
+[2026-12-30T10:41:25.524Z]                "packageJsonName": "renovate-webhook",
+[2026-12-30T10:41:25.524Z]                "yarnZeroInstall": false
+[2026-12-30T10:41:25.524Z]              },
+[2026-12-30T10:41:25.524Z]              "packageFile": "webhook/package.json",
+[2026-12-30T10:41:25.524Z]              "packageFileVersion": "1.0.0",
+[2026-12-30T10:41:25.524Z]              "skipInstalls": true
+[2026-12-30T10:41:25.524Z]            }
+[2026-12-30T10:41:25.524Z]          ],
+[2026-12-30T10:41:25.524Z]          "regex": [
+[2026-12-30T10:41:25.524Z]            {
+[2026-12-30T10:41:25.524Z]              "deps": [
+[2026-12-30T10:41:25.524Z]                {
+[2026-12-30T10:41:25.524Z]                  "currentDigest": "sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:25.524Z]                  "currentValue": "45.57.0",
+[2026-12-30T10:41:25.524Z]                  "datasource": "docker",
+[2026-12-30T10:41:25.524Z]                  "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.524Z]                  "packageName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.524Z]                  "replaceString": "# renovate: datasource=docker depName=ghcr.io/renovatebot/renovate versioning=semver\n          RENOVATE_IMAGE=\"ghcr.io/renovatebot/renovate:45.57.0@sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:25.524Z]                  "versioning": "semver",
+[2026-12-30T10:41:25.524Z]                  "updates": [
+[2026-12-30T10:41:25.524Z]                    {
+[2026-12-30T10:41:25.524Z]                      "bucket": "non-major",
+[2026-12-30T10:41:25.524Z]                      "newVersion": "45.60.0",
+[2026-12-30T10:41:25.524Z]                      "newValue": "45.60.0",
+[2026-12-30T10:41:25.524Z]                      "newMajor": 45,
+[2026-12-30T10:41:25.524Z]                      "newMinor": 60,
+[2026-12-30T10:41:25.524Z]                      "newPatch": 0,
+[2026-12-30T10:41:25.524Z]                      "updateType": "minor",
+[2026-12-30T10:41:25.524Z]                      "isBreaking": false,
+[2026-12-30T10:41:25.524Z]                      "newDigest": "sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767",
+[2026-12-30T10:41:25.524Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.524Z]                    }
+[2026-12-30T10:41:25.524Z]                  ],
+[2026-12-30T10:41:25.524Z]                  "warnings": [],
+[2026-12-30T10:41:25.524Z]                  "sourceUrl": "https://github.com/renovatebot/renovate",
+[2026-12-30T10:41:25.524Z]                  "registryUrl": "https://ghcr.io",
+[2026-12-30T10:41:25.524Z]                  "homepage": "https://renovatebot.com",
+[2026-12-30T10:41:25.524Z]                  "lookupName": "renovatebot/renovate",
+[2026-12-30T10:41:25.524Z]                  "currentVersion": "45.57.0",
+[2026-12-30T10:41:25.524Z]                  "isSingleVersion": true,
+[2026-12-30T10:41:25.524Z]                  "fixedVersion": "45.57.0"
+[2026-12-30T10:41:25.524Z]                }
+[2026-12-30T10:41:25.524Z]              ],
+[2026-12-30T10:41:25.524Z]              "matchStrings": [
+[2026-12-30T10:41:25.524Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)@(?<currentDigest>[^\\s\"']+)"
+[2026-12-30T10:41:25.524Z]              ],
+[2026-12-30T10:41:25.524Z]              "packageFile": ".github/workflows/renovate.yaml",
+[2026-12-30T10:41:25.524Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-30T10:41:25.524Z]            },
+[2026-12-30T10:41:25.524Z]            {
+[2026-12-30T10:41:25.524Z]              "deps": [
+[2026-12-30T10:41:25.524Z]                {
+[2026-12-30T10:41:25.524Z]                  "currentDigest": "sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:25.524Z]                  "currentValue": "45.57.0",
+[2026-12-30T10:41:25.524Z]                  "datasource": "docker",
+[2026-12-30T10:41:25.524Z]                  "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.524Z]                  "packageName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.524Z]                  "replaceString": "# renovate: datasource=docker depName=ghcr.io/renovatebot/renovate versioning=semver\nRENOVATE_IMAGE=\"ghcr.io/renovatebot/renovate:45.57.0@sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:25.524Z]                  "versioning": "semver",
+[2026-12-30T10:41:25.524Z]                  "updates": [
+[2026-12-30T10:41:25.524Z]                    {
+[2026-12-30T10:41:25.524Z]                      "bucket": "non-major",
+[2026-12-30T10:41:25.524Z]                      "newVersion": "45.60.0",
+[2026-12-30T10:41:25.524Z]                      "newValue": "45.60.0",
+[2026-12-30T10:41:25.524Z]                      "newMajor": 45,
+[2026-12-30T10:41:25.524Z]                      "newMinor": 60,
+[2026-12-30T10:41:25.524Z]                      "newPatch": 0,
+[2026-12-30T10:41:25.524Z]                      "updateType": "minor",
+[2026-12-30T10:41:25.524Z]                      "isBreaking": false,
+[2026-12-30T10:41:25.524Z]                      "newDigest": "sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767",
+[2026-12-30T10:41:25.524Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.524Z]                    }
+[2026-12-30T10:41:25.525Z]                  ],
+[2026-12-30T10:41:25.525Z]                  "warnings": [],
+[2026-12-30T10:41:25.525Z]                  "sourceUrl": "https://github.com/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "registryUrl": "https://ghcr.io",
+[2026-12-30T10:41:25.525Z]                  "homepage": "https://renovatebot.com",
+[2026-12-30T10:41:25.525Z]                  "lookupName": "renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "currentVersion": "45.57.0",
+[2026-12-30T10:41:25.525Z]                  "isSingleVersion": true,
+[2026-12-30T10:41:25.525Z]                  "fixedVersion": "45.57.0"
+[2026-12-30T10:41:25.525Z]                }
+[2026-12-30T10:41:25.525Z]              ],
+[2026-12-30T10:41:25.525Z]              "matchStrings": [
+[2026-12-30T10:41:25.525Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)@(?<currentDigest>[^\\s\"']+)"
+[2026-12-30T10:41:25.525Z]              ],
+[2026-12-30T10:41:25.525Z]              "packageFile": "README.md",
+[2026-12-30T10:41:25.525Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-30T10:41:25.525Z]            },
+[2026-12-30T10:41:25.525Z]            {
+[2026-12-30T10:41:25.525Z]              "deps": [
+[2026-12-30T10:41:25.525Z]                {
+[2026-12-30T10:41:25.525Z]                  "currentDigest": "sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:25.525Z]                  "currentValue": "45.57",
+[2026-12-30T10:41:25.525Z]                  "datasource": "docker",
+[2026-12-30T10:41:25.525Z]                  "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "packageName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "replaceString": "# renovate: datasource=docker depName=ghcr.io/renovatebot/renovate\n        //   IMAGE=\"ghcr.io/renovatebot/renovate:45.57@sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:25.525Z]                  "versioning": "semver-coerced",
+[2026-12-30T10:41:25.525Z]                  "updates": [
+[2026-12-30T10:41:25.525Z]                    {
+[2026-12-30T10:41:25.525Z]                      "bucket": "non-major",
+[2026-12-30T10:41:25.525Z]                      "newVersion": "45.60",
+[2026-12-30T10:41:25.525Z]                      "newValue": "45.60",
+[2026-12-30T10:41:25.525Z]                      "newMajor": 45,
+[2026-12-30T10:41:25.525Z]                      "newMinor": 60,
+[2026-12-30T10:41:25.525Z]                      "newPatch": 0,
+[2026-12-30T10:41:25.525Z]                      "updateType": "minor",
+[2026-12-30T10:41:25.525Z]                      "isBreaking": false,
+[2026-12-30T10:41:25.525Z]                      "newDigest": "sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767",
+[2026-12-30T10:41:25.525Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.525Z]                    },
+[2026-12-30T10:41:25.525Z]                    {
+[2026-12-30T10:41:25.525Z]                      "updateType": "digest",
+[2026-12-30T10:41:25.525Z]                      "newValue": "45.57",
+[2026-12-30T10:41:25.525Z]                      "newDigest": "sha256:d45927a3c39596a607d78a758bbf3aaa65689d1e7f9da6dd7782e3361c320cf9",
+[2026-12-30T10:41:25.525Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.525Z]                    }
+[2026-12-30T10:41:25.525Z]                  ],
+[2026-12-30T10:41:25.525Z]                  "warnings": [],
+[2026-12-30T10:41:25.525Z]                  "sourceUrl": "https://github.com/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "registryUrl": "https://ghcr.io",
+[2026-12-30T10:41:25.525Z]                  "homepage": "https://renovatebot.com",
+[2026-12-30T10:41:25.525Z]                  "lookupName": "renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "currentVersion": "45.57",
+[2026-12-30T10:41:25.525Z]                  "isSingleVersion": true,
+[2026-12-30T10:41:25.525Z]                  "fixedVersion": "45.57"
+[2026-12-30T10:41:25.525Z]                },
+[2026-12-30T10:41:25.525Z]                {
+[2026-12-30T10:41:25.525Z]                  "currentDigest": "sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:25.525Z]                  "currentValue": "45.57",
+[2026-12-30T10:41:25.525Z]                  "datasource": "docker",
+[2026-12-30T10:41:25.525Z]                  "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "packageName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "replaceString": "# renovate: datasource=docker depName=ghcr.io/renovatebot/renovate\n        //   image: ghcr.io/renovatebot/renovate:45.57@sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:25.525Z]                  "versioning": "semver-coerced",
+[2026-12-30T10:41:25.525Z]                  "updates": [
+[2026-12-30T10:41:25.525Z]                    {
+[2026-12-30T10:41:25.525Z]                      "bucket": "non-major",
+[2026-12-30T10:41:25.525Z]                      "newVersion": "45.60",
+[2026-12-30T10:41:25.525Z]                      "newValue": "45.60",
+[2026-12-30T10:41:25.525Z]                      "newMajor": 45,
+[2026-12-30T10:41:25.525Z]                      "newMinor": 60,
+[2026-12-30T10:41:25.525Z]                      "newPatch": 0,
+[2026-12-30T10:41:25.525Z]                      "updateType": "minor",
+[2026-12-30T10:41:25.525Z]                      "isBreaking": false,
+[2026-12-30T10:41:25.525Z]                      "newDigest": "sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767",
+[2026-12-30T10:41:25.525Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.525Z]                    },
+[2026-12-30T10:41:25.525Z]                    {
+[2026-12-30T10:41:25.525Z]                      "updateType": "digest",
+[2026-12-30T10:41:25.525Z]                      "newValue": "45.57",
+[2026-12-30T10:41:25.525Z]                      "newDigest": "sha256:d45927a3c39596a607d78a758bbf3aaa65689d1e7f9da6dd7782e3361c320cf9",
+[2026-12-30T10:41:25.525Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.525Z]                    }
+[2026-12-30T10:41:25.525Z]                  ],
+[2026-12-30T10:41:25.525Z]                  "warnings": [],
+[2026-12-30T10:41:25.525Z]                  "sourceUrl": "https://github.com/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "registryUrl": "https://ghcr.io",
+[2026-12-30T10:41:25.525Z]                  "homepage": "https://renovatebot.com",
+[2026-12-30T10:41:25.525Z]                  "lookupName": "renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "currentVersion": "45.57",
+[2026-12-30T10:41:25.525Z]                  "isSingleVersion": true,
+[2026-12-30T10:41:25.525Z]                  "fixedVersion": "45.57"
+[2026-12-30T10:41:25.525Z]                }
+[2026-12-30T10:41:25.525Z]              ],
+[2026-12-30T10:41:25.525Z]              "matchStrings": [
+[2026-12-30T10:41:25.525Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)@(?<currentDigest>[^\\s\"']+)"
+[2026-12-30T10:41:25.525Z]              ],
+[2026-12-30T10:41:25.525Z]              "packageFile": "default.json",
+[2026-12-30T10:41:25.525Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-30T10:41:25.525Z]            },
+[2026-12-30T10:41:25.525Z]            {
+[2026-12-30T10:41:25.525Z]              "deps": [
+[2026-12-30T10:41:25.525Z]                {
+[2026-12-30T10:41:25.525Z]                  "currentValue": "45.57",
+[2026-12-30T10:41:25.525Z]                  "datasource": "docker",
+[2026-12-30T10:41:25.525Z]                  "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "digestPinningUnsupported": true,
+[2026-12-30T10:41:25.525Z]                  "packageName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "replaceString": "# renovate: datasource=docker depName=ghcr.io/renovatebot/renovate\n        //   image: ghcr.io/renovatebot/renovate:45.57\n",
+[2026-12-30T10:41:25.525Z]                  "versioning": "semver-coerced",
+[2026-12-30T10:41:25.525Z]                  "updates": [
+[2026-12-30T10:41:25.525Z]                    {
+[2026-12-30T10:41:25.525Z]                      "bucket": "non-major",
+[2026-12-30T10:41:25.525Z]                      "newVersion": "45.60",
+[2026-12-30T10:41:25.525Z]                      "newValue": "45.60",
+[2026-12-30T10:41:25.525Z]                      "newMajor": 45,
+[2026-12-30T10:41:25.525Z]                      "newMinor": 60,
+[2026-12-30T10:41:25.525Z]                      "newPatch": 0,
+[2026-12-30T10:41:25.525Z]                      "updateType": "minor",
+[2026-12-30T10:41:25.525Z]                      "isBreaking": false,
+[2026-12-30T10:41:25.525Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.525Z]                    }
+[2026-12-30T10:41:25.525Z]                  ],
+[2026-12-30T10:41:25.525Z]                  "warnings": [],
+[2026-12-30T10:41:25.525Z]                  "sourceUrl": "https://github.com/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "registryUrl": "https://ghcr.io",
+[2026-12-30T10:41:25.525Z]                  "homepage": "https://renovatebot.com",
+[2026-12-30T10:41:25.525Z]                  "lookupName": "renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "currentVersion": "45.57",
+[2026-12-30T10:41:25.525Z]                  "isSingleVersion": true,
+[2026-12-30T10:41:25.525Z]                  "fixedVersion": "45.57"
+[2026-12-30T10:41:25.525Z]                },
+[2026-12-30T10:41:25.525Z]                {
+[2026-12-30T10:41:25.525Z]                  "currentValue": "#|//)",
+[2026-12-30T10:41:25.525Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.525Z]                  "depName": "renovate",
+[2026-12-30T10:41:25.525Z]                  "digestPinningUnsupported": true,
+[2026-12-30T10:41:25.525Z]                  "packageName": "renovate",
+[2026-12-30T10:41:25.525Z]                  "replaceString": "# renovate: datasource=npm depName=renovate versioning=npm\n        //   RENOVATE_NPM_VERSION=45.53.0\n        \"(?:#|//) ",
+[2026-12-30T10:41:25.525Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.525Z]                  "updates": [],
+[2026-12-30T10:41:25.525Z]                  "warnings": [],
+[2026-12-30T10:41:25.525Z]                  "skipReason": "invalid-value"
+[2026-12-30T10:41:25.525Z]                }
+[2026-12-30T10:41:25.525Z]              ],
+[2026-12-30T10:41:25.525Z]              "matchStrings": [
+[2026-12-30T10:41:25.525Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?[^:]+:(?<currentValue>[^\\s@\"']+)(?:[\"'\\s]|$)"
+[2026-12-30T10:41:25.525Z]              ],
+[2026-12-30T10:41:25.525Z]              "packageFile": "default.json",
+[2026-12-30T10:41:25.525Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-30T10:41:25.525Z]            },
+[2026-12-30T10:41:25.525Z]            {
+[2026-12-30T10:41:25.525Z]              "deps": [
+[2026-12-30T10:41:25.525Z]                {
+[2026-12-30T10:41:25.525Z]                  "currentValue": "v2.108.0",
+[2026-12-30T10:41:25.525Z]                  "datasource": "github-releases",
+[2026-12-30T10:41:25.525Z]                  "depName": "cli/cli",
+[2026-12-30T10:41:25.525Z]                  "digestPinningUnsupported": true,
+[2026-12-30T10:41:25.525Z]                  "packageName": "cli/cli",
+[2026-12-30T10:41:25.525Z]                  "replaceString": "# renovate: datasource=github-releases depName=cli/cli\nCLI_VERSION=\"v2.108.0\"",
+[2026-12-30T10:41:25.525Z]                  "versioning": "semver-coerced",
+[2026-12-30T10:41:25.525Z]                  "updates": [],
+[2026-12-30T10:41:25.525Z]                  "warnings": [],
+[2026-12-30T10:41:25.525Z]                  "sourceUrl": "https://github.com/cli/cli",
+[2026-12-30T10:41:25.525Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.525Z]                  "mostRecentTimestamp": "2026-12-16T21:45:37.000Z",
+[2026-12-30T10:41:25.525Z]                  "isAbandoned": false,
+[2026-12-30T10:41:25.525Z]                  "currentVersion": "v2.108.0",
+[2026-12-30T10:41:25.525Z]                  "currentVersionTimestamp": "2026-12-16T21:45:37.000Z",
+[2026-12-30T10:41:25.525Z]                  "currentVersionAgeInDays": 13,
+[2026-12-30T10:41:25.525Z]                  "fixedVersion": "v2.108.0"
+[2026-12-30T10:41:25.525Z]                }
+[2026-12-30T10:41:25.525Z]              ],
+[2026-12-30T10:41:25.525Z]              "matchStrings": [
+[2026-12-30T10:41:25.525Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?(?<currentValue>[^\\s@\"'#:]+)(?:[\"'\\s]|$)"
+[2026-12-30T10:41:25.525Z]              ],
+[2026-12-30T10:41:25.525Z]              "packageFile": "README.md",
+[2026-12-30T10:41:25.525Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-30T10:41:25.525Z]            },
+[2026-12-30T10:41:25.525Z]            {
+[2026-12-30T10:41:25.525Z]              "deps": [
+[2026-12-30T10:41:25.525Z]                {
+[2026-12-30T10:41:25.525Z]                  "currentValue": "45.57.0",
+[2026-12-30T10:41:25.525Z]                  "datasource": "github-releases",
+[2026-12-30T10:41:25.525Z]                  "depName": "renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "digestPinningUnsupported": true,
+[2026-12-30T10:41:25.525Z]                  "packageName": "renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "replaceString": "# renovate: datasource=github-releases depName=renovatebot/renovate\n        //   RENOVATE_VERSION=\"45.57.0\"",
+[2026-12-30T10:41:25.525Z]                  "versioning": "semver-coerced",
+[2026-12-30T10:41:25.525Z]                  "updates": [
+[2026-12-30T10:41:25.525Z]                    {
+[2026-12-30T10:41:25.525Z]                      "bucket": "non-major",
+[2026-12-30T10:41:25.525Z]                      "newVersion": "45.60.0",
+[2026-12-30T10:41:25.525Z]                      "newValue": "45.60.0",
+[2026-12-30T10:41:25.525Z]                      "releaseTimestamp": "2026-12-30T02:46:45.000Z",
+[2026-12-30T10:41:25.525Z]                      "newVersionAgeInDays": 0,
+[2026-12-30T10:41:25.525Z]                      "newMajor": 45,
+[2026-12-30T10:41:25.525Z]                      "newMinor": 60,
+[2026-12-30T10:41:25.525Z]                      "newPatch": 0,
+[2026-12-30T10:41:25.525Z]                      "updateType": "minor",
+[2026-12-30T10:41:25.525Z]                      "isBreaking": false,
+[2026-12-30T10:41:25.525Z]                      "libYears": 0.004736459918822933,
+[2026-12-30T10:41:25.525Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.525Z]                    }
+[2026-12-30T10:41:25.525Z]                  ],
+[2026-12-30T10:41:25.525Z]                  "warnings": [],
+[2026-12-30T10:41:25.525Z]                  "sourceUrl": "https://github.com/renovatebot/renovate",
+[2026-12-30T10:41:25.525Z]                  "registryUrl": "https://github.com",
+[2026-12-30T10:41:25.525Z]                  "currentVersion": "45.57.0",
+[2026-12-30T10:41:25.525Z]                  "currentVersionTimestamp": "2026-12-28T09:17:16.000Z",
+[2026-12-30T10:41:25.525Z]                  "currentVersionAgeInDays": 2,
+[2026-12-30T10:41:25.525Z]                  "isSingleVersion": true,
+[2026-12-30T10:41:25.525Z]                  "fixedVersion": "45.57.0"
+[2026-12-30T10:41:25.525Z]                },
+[2026-12-30T10:41:25.525Z]                {
+[2026-12-30T10:41:25.525Z]                  "currentValue": "45.53.0",
+[2026-12-30T10:41:25.525Z]                  "datasource": "npm",
+[2026-12-30T10:41:25.525Z]                  "depName": "renovate",
+[2026-12-30T10:41:25.525Z]                  "digestPinningUnsupported": true,
+[2026-12-30T10:41:25.525Z]                  "packageName": "renovate",
+[2026-12-30T10:41:25.525Z]                  "replaceString": "# renovate: datasource=npm depName=renovate versioning=npm\n        //   RENOVATE_NPM_VERSION=45.53.0\n",
+[2026-12-30T10:41:25.525Z]                  "versioning": "npm",
+[2026-12-30T10:41:25.525Z]                  "updates": [
+[2026-12-30T10:41:25.525Z]                    {
+[2026-12-30T10:41:25.525Z]                      "bucket": "non-major",
+[2026-12-30T10:41:25.525Z]                      "newVersion": "45.56.0",
+[2026-12-30T10:41:25.525Z]                      "newValue": "45.56.0",
+[2026-12-30T10:41:25.525Z]                      "hasAttestation": true,
+[2026-12-30T10:41:25.525Z]                      "downloadUrl": "https://registry.npmjs.org/renovate/-/renovate-45.56.0.tgz",
+[2026-12-30T10:41:25.525Z]                      "newDigest": "sha512-IYcO2VPnd+eD/iAN+lZ/xOmbMeUzD0hC32vT7P7Zzt0rQvWV+xbpN9yy5XMNiVSPBgNJVnTzHL3N0HODonTrFA==",
+[2026-12-30T10:41:25.525Z]                      "releaseTimestamp": "2026-12-27T10:06:49.441Z",
+[2026-12-30T10:41:25.525Z]                      "newVersionAgeInDays": 3,
+[2026-12-30T10:41:25.525Z]                      "newMajor": 45,
+[2026-12-30T10:41:25.525Z]                      "newMinor": 56,
+[2026-12-30T10:41:25.525Z]                      "newPatch": 0,
+[2026-12-30T10:41:25.525Z]                      "updateType": "minor",
+[2026-12-30T10:41:25.525Z]                      "isBreaking": false,
+[2026-12-30T10:41:25.525Z]                      "pendingVersions": [
+[2026-12-30T10:41:25.525Z]                        "45.56.1",
+[2026-12-30T10:41:25.525Z]                        "45.56.2",
+[2026-12-30T10:41:25.525Z]                        "45.56.3",
+[2026-12-30T10:41:25.525Z]                        "45.56.4",
+[2026-12-30T10:41:25.525Z]                        "45.57.0",
+[2026-12-30T10:41:25.525Z]                        "45.57.1",
+[2026-12-30T10:41:25.525Z]                        "45.57.2",
+[2026-12-30T10:41:25.525Z]                        "45.57.3",
+[2026-12-30T10:41:25.525Z]                        "45.58.0",
+[2026-12-30T10:41:25.527Z]                        "45.58.1",
+[2026-12-30T10:41:25.527Z]                        "45.58.2",
+[2026-12-30T10:41:25.527Z]                        "45.59.0",
+[2026-12-30T10:41:25.527Z]                        "45.59.1",
+[2026-12-30T10:41:25.527Z]                        "45.60.0"
+[2026-12-30T10:41:25.527Z]                      ],
+[2026-12-30T10:41:25.527Z]                      "libYears": 0.0050369683536276005,
+[2026-12-30T10:41:25.527Z]                      "branchName": "renovate/renovate"
+[2026-12-30T10:41:25.527Z]                    }
+[2026-12-30T10:41:25.527Z]                  ],
+[2026-12-30T10:41:25.527Z]                  "warnings": [],
+[2026-12-30T10:41:25.527Z]                  "sourceUrl": "https://github.com/renovatebot/renovate",
+[2026-12-30T10:41:25.527Z]                  "registryUrl": "https://registry.npmjs.org",
+[2026-12-30T10:41:25.527Z]                  "homepage": "https://renovatebot.com",
+[2026-12-30T10:41:25.527Z]                  "currentVersion": "45.53.0",
+[2026-12-30T10:41:25.527Z]                  "currentVersionTimestamp": "2026-12-25T13:59:23.607Z",
+[2026-12-30T10:41:25.527Z]                  "currentVersionAgeInDays": 4,
+[2026-12-30T10:41:25.527Z]                  "isSingleVersion": true,
+[2026-12-30T10:41:25.527Z]                  "fixedVersion": "45.53.0"
+[2026-12-30T10:41:25.527Z]                }
+[2026-12-30T10:41:25.527Z]              ],
+[2026-12-30T10:41:25.527Z]              "matchStrings": [
+[2026-12-30T10:41:25.527Z]                "(?:#|//) renovate: datasource=(?<datasource>.*?)(?: depName=(?<depName>.+?))?(?: packageName=(?<packageName>.+?))?(?: versioning=(?<versioning>.+?))?(?: extractVersion=(?<extractVersion>.+?))?(?: registryUrl=(?<registryUrl>.+?))?\\n\\s*[^=:\\n]+[=:]\\s*[\"']?(?<currentValue>[^\\s@\"'#:]+)(?:[\"'\\s]|$)"
+[2026-12-30T10:41:25.527Z]              ],
+[2026-12-30T10:41:25.527Z]              "packageFile": "default.json",
+[2026-12-30T10:41:25.527Z]              "versioningTemplate": "{{#if versioning}}{{{versioning}}}{{else}}semver-coerced{{/if}}"
+[2026-12-30T10:41:25.527Z]            }
+[2026-12-30T10:41:25.527Z]          ],
+[2026-12-30T10:41:25.527Z]          "renovate-config": [
+[2026-12-30T10:41:25.527Z]            {
+[2026-12-30T10:41:25.527Z]              "deps": [
+[2026-12-30T10:41:25.527Z]                {
+[2026-12-30T10:41:25.527Z]                  "depName": "idelsink/renovate-runner",
+[2026-12-30T10:41:25.527Z]                  "packageName": "idelsink/renovate-runner",
+[2026-12-30T10:41:25.527Z]                  "skipReason": "unspecified-version",
+[2026-12-30T10:41:25.527Z]                  "updates": []
+[2026-12-30T10:41:25.527Z]                }
+[2026-12-30T10:41:25.527Z]              ],
+[2026-12-30T10:41:25.527Z]              "packageFile": "renovate.json"
+[2026-12-30T10:41:25.527Z]            }
+[2026-12-30T10:41:25.527Z]          ]
+[2026-12-30T10:41:25.527Z]        }
+[2026-12-30T10:41:25.527Z] DEBUG: detectSemanticCommits() (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: semanticCommits: returning "enabled" from cache (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: processRepo() (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: Processing 2 branches: renovate/lock-file-maintenance, renovate/renovate (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: getBranchPr(renovate/renovate) (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: findPr(renovate/renovate, undefined, open) (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: getBranchPr(renovate/lock-file-maintenance) (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: findPr(renovate/lock-file-maintenance, undefined, open) (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: 0 PRs are currently open (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: ConcurrentPRs count = 0 (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: 0 PRs are currently open (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: VulnerabilityConcurrentPRs count = 0 (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: 1 already existing branches found. (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: Branches count = 1 (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: 0 already existing branches found. (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: VulnerabilityBranches count = 0 (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: Calculating PRs created so far in this hour currentHourStart=2026-12-30T10:00:00.000Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: 0 PRs have been created so far in this hour. (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: HourlyPRs count = 0 (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: Calculating commits so far in this hour currentHourStart=2026-12-30T10:00:00.000Z, for 2 branches (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: getAllBranchUpdateDates (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: syncGit(): Initializing git repository into /tmp/renovate/repos/github/idelsink/renovate-runner (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:25.527Z] DEBUG: Performing blobless clone (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.639Z] DEBUG: git clone completed (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.639Z]        "durationMs": 1112
+[2026-12-30T10:41:26.661Z] DEBUG: latest repository commit (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.661Z]        "latestCommit": {
+[2026-12-30T10:41:26.661Z]          "hash": "3fa4d17ce9b8732ed7f1f11528596e8c79fda5ad",
+[2026-12-30T10:41:26.661Z]          "date": "2026-12-28T22:31:13+01:00",
+[2026-12-30T10:41:26.661Z]          "message": "chore(deps): lock file maintenance (#342)",
+[2026-12-30T10:41:26.661Z]          "refs": "HEAD -> main, origin/main, origin/HEAD",
+[2026-12-30T10:41:26.661Z]          "body": "Co-authored-by: renovate-iws[bot] <260228940+renovate-iws[bot]@users.noreply.github.com>",
+[2026-12-30T10:41:26.661Z]          "author_name": "renovate-iws[bot]",
+[2026-12-30T10:41:26.661Z]          "author_email": "260228940+renovate-iws[bot]@users.noreply.github.com"
+[2026-12-30T10:41:26.661Z]        }
+[2026-12-30T10:41:26.669Z] DEBUG: Current branch SHA: 3fa4d17ce9b8732ed7f1f11528596e8c79fda5ad (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.679Z] DEBUG: 0 commits so far in this hour. (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.680Z] DEBUG: HourlyCommits count = 0 (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.680Z] DEBUG: syncBranchState() (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.680Z] DEBUG: branch.isUpToDate(): needs recalculation (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.682Z] DEBUG: getBranchPr(renovate/renovate) (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.682Z] DEBUG: findPr(renovate/renovate, undefined, open) (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.682Z] DEBUG: branchExists=true (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.682Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.682Z] DEBUG: recreateClosed is true. No need to check for closed PR. (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.683Z] DEBUG: Open PR Count: 0, Existing Branch Count: 1, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.683Z] DEBUG: commitHourlyLimit of the upgrades present in this branch (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.683Z]        "limits": [
+[2026-12-30T10:41:26.683Z]          {"depName": "ghcr.io/renovatebot/renovate", "commitHourlyLimit": 0},
+[2026-12-30T10:41:26.683Z]          {"depName": "renovate", "commitHourlyLimit": 0},
+[2026-12-30T10:41:26.683Z]          {"depName": "renovatebot/renovate", "commitHourlyLimit": 0}
+[2026-12-30T10:41:26.683Z]        ]
+[2026-12-30T10:41:26.683Z] DEBUG: commitHourlyLimit of this branch is unlimited, because at least one of the upgrade has it's commitHourlyLimit set to "No limit" ie. 0 or null (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.683Z] DEBUG: Checking if PR has been edited (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.684Z] DEBUG: branch.isModified(): using cached result "false" (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.684Z] DEBUG: Checking schedule(schedule=before 6am on Monday, tz=null, now=2026-12-30T10:41:26.684Z) (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.686Z] DEBUG: Checking 1 schedule(s) (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.687Z] DEBUG: Checking schedule "before 6am on Monday" (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.687Z]        "parsedSchedule": {"schedules": [{"t_b": [21600], "d": [2]}], "exceptions": [], "error": -1}
+[2026-12-30T10:41:26.688Z] DEBUG: Package not scheduled (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.688Z] DEBUG: Skipping PR creation out of schedule (repository=idelsink/renovate-runner, branch=renovate/renovate)
+[2026-12-30T10:41:26.688Z] DEBUG: syncBranchState() (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.688Z] DEBUG: getBranchPr(renovate/lock-file-maintenance) (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.688Z] DEBUG: findPr(renovate/lock-file-maintenance, undefined, open) (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.689Z] DEBUG: branchExists=false (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.689Z] DEBUG: dependencyDashboardCheck=undefined (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.689Z] DEBUG: recreateClosed is true. No need to check for closed PR. (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.689Z] DEBUG: Open PR Count: 0, Existing Branch Count: 1, Hourly PR Count: 0, Hourly Commit Count: 0 (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.689Z] DEBUG: prHourlyLimit of the upgrades present in this branch (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.689Z]        "limits": [{"prHourlyLimit": 2}]
+[2026-12-30T10:41:26.689Z] DEBUG: Calculated lowest prHourlyLimit among the upgrades present in this branch is 2. (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.689Z] DEBUG: branchConcurrentLimit of the upgrades present in this branch (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.689Z]        "limits": [{"branchConcurrentLimit": null}]
+[2026-12-30T10:41:26.690Z] DEBUG: Calculated lowest branchConcurrentLimit among the upgrades present in this branch is 5. (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.690Z] DEBUG: commitHourlyLimit of the upgrades present in this branch (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.690Z]        "limits": [{"commitHourlyLimit": 0}]
+[2026-12-30T10:41:26.690Z] DEBUG: commitHourlyLimit of this branch is unlimited, because at least one of the upgrade has it's commitHourlyLimit set to "No limit" ie. 0 or null (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.690Z] DEBUG: Checking schedule(schedule=* 0-3 * * 1, tz=null, now=2026-12-30T10:41:26.690Z) (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.691Z] DEBUG: Checking 1 schedule(s) (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.694Z] DEBUG: Human-readable summary for cron:: Every minute, between 12:00 AM and 03:59 AM, only on Monday (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.695Z] DEBUG: Package not scheduled (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.696Z] DEBUG: Skipping branch creation as not within schedule (repository=idelsink/renovate-runner, branch=renovate/lock-file-maintenance)
+[2026-12-30T10:41:26.696Z] DEBUG: getBranchPr(renovate/renovate) (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.696Z] DEBUG: findPr(renovate/renovate, undefined, open) (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.696Z] DEBUG: getBranchUpdateDate(): using cached result "2026-12-28T21:08:49.000+00:00" (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.839Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/renovate-runner/contents/renovate.json from 2026-12-30T10:40:39.006Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.840Z] DEBUG: Config does not need migration (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.840Z] DEBUG: ensureDependencyDashboard() (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.840Z] DEBUG: Ensuring Dependency Dashboard (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:26.841Z] DEBUG: Checking packageFiles for deprecated or replacement packages (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:27.137Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/renovate-runner/issues/173 from 2026-12-30T10:40:40.205Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:27.138Z] DEBUG: Issues cache: Updating issue 173 in cache (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:27.412Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/renovate-runner/issues/173 from 2026-12-30T10:41:27.137Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:27.412Z] DEBUG: Issues cache: Updating issue 173 in cache (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:27.443Z] DEBUG: ensureIssue(Dependency Dashboard) (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:27.723Z] DEBUG: http cache: Using cached response: https://api.github.com/repos/idelsink/renovate-runner/issues/173 from 2026-12-30T10:41:27.411Z (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:27.723Z] DEBUG: Issues cache: Updating issue 173 in cache (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:27.723Z] DEBUG: Patching issue (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.283Z] DEBUG: Issues cache: Updating issue 173 in cache (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.283Z] DEBUG: Issue updated (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.284Z] DEBUG: checkReconfigureBranch() (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.284Z] DEBUG: No reconfigure branch found (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.284Z]        "reconfigureBranch": "renovate/reconfigure"
+[2026-12-30T10:41:28.284Z] DEBUG: Removing any stale branches (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.284Z] DEBUG: config.repoIsOnboarded=true (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.285Z] DEBUG: Branch lists (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.285Z]        "branchList": ["renovate/lock-file-maintenance", "renovate/renovate"],
+[2026-12-30T10:41:28.285Z]        "renovateBranches": ["renovate/renovate"]
+[2026-12-30T10:41:28.285Z] DEBUG: remainingBranches= (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.285Z] DEBUG: No branches to clean up (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.319Z] DEBUG: PackageFiles.clear() - Package files deleted (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.319Z] DEBUG: Repo is activated (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.327Z] DEBUG: Branch summary (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.327Z]        "cacheModified": true,
+[2026-12-30T10:41:28.327Z]        "baseBranches": [{"branchName": "main", "sha": "3fa4d17ce9b8732ed7f1f11528596e8c79fda5ad"}],
+[2026-12-30T10:41:28.327Z]        "branches": [
+[2026-12-30T10:41:28.327Z]          {
+[2026-12-30T10:41:28.327Z]            "automerge": true,
+[2026-12-30T10:41:28.327Z]            "baseBranch": "main",
+[2026-12-30T10:41:28.327Z]            "baseBranchSha": "3fa4d17ce9b8732ed7f1f11528596e8c79fda5ad",
+[2026-12-30T10:41:28.327Z]            "branchName": "renovate/renovate",
+[2026-12-30T10:41:28.327Z]            "branchSha": "a8b3e61f5f936edb2c9f304fc7aee3d5d9bc5559",
+[2026-12-30T10:41:28.327Z]            "isModified": false,
+[2026-12-30T10:41:28.327Z]            "isPristine": false
+[2026-12-30T10:41:28.327Z]          }
+[2026-12-30T10:41:28.327Z]        ],
+[2026-12-30T10:41:28.327Z]        "defaultBranch": "main",
+[2026-12-30T10:41:28.327Z]        "inactiveBranches": ["renovate/lock-file-maintenance"]
+[2026-12-30T10:41:28.328Z] DEBUG: branches info extended (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.328Z]        "branchesInformation": [
+[2026-12-30T10:41:28.328Z]          {
+[2026-12-30T10:41:28.328Z]            "baseBranch": "main",
+[2026-12-30T10:41:28.328Z]            "branchName": "renovate/renovate",
+[2026-12-30T10:41:28.328Z]            "prNo": null,
+[2026-12-30T10:41:28.328Z]            "prTitle": "chore(deps): update renovate",
+[2026-12-30T10:41:28.328Z]            "result": "not-scheduled",
+[2026-12-30T10:41:28.328Z]            "upgrades": [
+[2026-12-30T10:41:28.328Z]              {
+[2026-12-30T10:41:28.328Z]                "datasource": "docker",
+[2026-12-30T10:41:28.328Z]                "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:28.328Z]                "displayPending": "",
+[2026-12-30T10:41:28.328Z]                "fixedVersion": "45.57",
+[2026-12-30T10:41:28.328Z]                "currentVersion": "45.57",
+[2026-12-30T10:41:28.328Z]                "currentValue": "45.57",
+[2026-12-30T10:41:28.328Z]                "newValue": "45.60",
+[2026-12-30T10:41:28.328Z]                "newVersion": "45.60",
+[2026-12-30T10:41:28.328Z]                "packageFile": "default.json",
+[2026-12-30T10:41:28.328Z]                "updateType": "minor",
+[2026-12-30T10:41:28.328Z]                "packageName": "ghcr.io/renovatebot/renovate"
+[2026-12-30T10:41:28.328Z]              },
+[2026-12-30T10:41:28.328Z]              {
+[2026-12-30T10:41:28.328Z]                "datasource": "docker",
+[2026-12-30T10:41:28.328Z]                "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:28.328Z]                "displayPending": "",
+[2026-12-30T10:41:28.328Z]                "fixedVersion": "45.57",
+[2026-12-30T10:41:28.328Z]                "currentVersion": "45.57",
+[2026-12-30T10:41:28.328Z]                "currentValue": "45.57",
+[2026-12-30T10:41:28.328Z]                "currentDigest": "sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:28.328Z]                "newValue": "45.60",
+[2026-12-30T10:41:28.328Z]                "newVersion": "45.60",
+[2026-12-30T10:41:28.328Z]                "newDigest": "sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767",
+[2026-12-30T10:41:28.328Z]                "packageFile": "default.json",
+[2026-12-30T10:41:28.328Z]                "updateType": "minor",
+[2026-12-30T10:41:28.328Z]                "packageName": "ghcr.io/renovatebot/renovate"
+[2026-12-30T10:41:28.328Z]              },
+[2026-12-30T10:41:28.328Z]              {
+[2026-12-30T10:41:28.328Z]                "datasource": "docker",
+[2026-12-30T10:41:28.328Z]                "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:28.328Z]                "displayPending": "",
+[2026-12-30T10:41:28.328Z]                "fixedVersion": "45.57",
+[2026-12-30T10:41:28.328Z]                "currentVersion": "45.57",
+[2026-12-30T10:41:28.328Z]                "currentValue": "45.57",
+[2026-12-30T10:41:28.328Z]                "currentDigest": "sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:28.328Z]                "newValue": "45.60",
+[2026-12-30T10:41:28.328Z]                "newVersion": "45.60",
+[2026-12-30T10:41:28.328Z]                "newDigest": "sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767",
+[2026-12-30T10:41:28.328Z]                "packageFile": "default.json",
+[2026-12-30T10:41:28.328Z]                "updateType": "minor",
+[2026-12-30T10:41:28.328Z]                "packageName": "ghcr.io/renovatebot/renovate"
+[2026-12-30T10:41:28.328Z]              },
+[2026-12-30T10:41:28.328Z]              {
+[2026-12-30T10:41:28.328Z]                "datasource": "docker",
+[2026-12-30T10:41:28.328Z]                "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:28.328Z]                "displayPending": "",
+[2026-12-30T10:41:28.328Z]                "fixedVersion": "45.57.0",
+[2026-12-30T10:41:28.328Z]                "currentVersion": "45.57.0",
+[2026-12-30T10:41:28.328Z]                "currentValue": "45.57.0",
+[2026-12-30T10:41:28.328Z]                "currentDigest": "sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:28.328Z]                "newValue": "45.60.0",
+[2026-12-30T10:41:28.328Z]                "newVersion": "45.60.0",
+[2026-12-30T10:41:28.328Z]                "newDigest": "sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767",
+[2026-12-30T10:41:28.328Z]                "packageFile": "README.md",
+[2026-12-30T10:41:28.328Z]                "updateType": "minor",
+[2026-12-30T10:41:28.328Z]                "packageName": "ghcr.io/renovatebot/renovate"
+[2026-12-30T10:41:28.328Z]              },
+[2026-12-30T10:41:28.328Z]              {
+[2026-12-30T10:41:28.328Z]                "datasource": "docker",
+[2026-12-30T10:41:28.329Z]                "depName": "ghcr.io/renovatebot/renovate",
+[2026-12-30T10:41:28.329Z]                "displayPending": "",
+[2026-12-30T10:41:28.329Z]                "fixedVersion": "45.57.0",
+[2026-12-30T10:41:28.329Z]                "currentVersion": "45.57.0",
+[2026-12-30T10:41:28.329Z]                "currentValue": "45.57.0",
+[2026-12-30T10:41:28.329Z]                "currentDigest": "sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392",
+[2026-12-30T10:41:28.329Z]                "newValue": "45.60.0",
+[2026-12-30T10:41:28.329Z]                "newVersion": "45.60.0",
+[2026-12-30T10:41:28.329Z]                "newDigest": "sha256:41acf06e72381aa83a26a8d0f05e5ed37da539b159cc986fadf60bf106280767",
+[2026-12-30T10:41:28.329Z]                "packageFile": ".github/workflows/renovate.yaml",
+[2026-12-30T10:41:28.329Z]                "updateType": "minor",
+[2026-12-30T10:41:28.329Z]                "packageName": "ghcr.io/renovatebot/renovate"
+[2026-12-30T10:41:28.329Z]              },
+[2026-12-30T10:41:28.329Z]              {
+[2026-12-30T10:41:28.329Z]                "datasource": "npm",
+[2026-12-30T10:41:28.329Z]                "depName": "renovate",
+[2026-12-30T10:41:28.329Z]                "displayPending": "`45.60.0` (+13)",
+[2026-12-30T10:41:28.329Z]                "fixedVersion": "45.53.0",
+[2026-12-30T10:41:28.329Z]                "currentVersion": "45.53.0",
+[2026-12-30T10:41:28.329Z]                "currentValue": "45.53.0",
+[2026-12-30T10:41:28.329Z]                "newValue": "45.56.0",
+[2026-12-30T10:41:28.329Z]                "newVersion": "45.56.0",
+[2026-12-30T10:41:28.329Z]                "newDigest": "sha512-IYcO2VPnd+eD/iAN+lZ/xOmbMeUzD0hC32vT7P7Zzt0rQvWV+xbpN9yy5XMNiVSPBgNJVnTzHL3N0HODonTrFA==",
+[2026-12-30T10:41:28.329Z]                "packageFile": "default.json",
+[2026-12-30T10:41:28.329Z]                "updateType": "minor",
+[2026-12-30T10:41:28.329Z]                "packageName": "renovate"
+[2026-12-30T10:41:28.329Z]              },
+[2026-12-30T10:41:28.329Z]              {
+[2026-12-30T10:41:28.329Z]                "datasource": "npm",
+[2026-12-30T10:41:28.329Z]                "depName": "renovate",
+[2026-12-30T10:41:28.329Z]                "displayPending": "`45.60.0` (+13)",
+[2026-12-30T10:41:28.329Z]                "fixedVersion": "45.53.0",
+[2026-12-30T10:41:28.329Z]                "currentVersion": "45.53.0",
+[2026-12-30T10:41:28.329Z]                "currentValue": "45.53.0",
+[2026-12-30T10:41:28.329Z]                "newValue": "45.56.0",
+[2026-12-30T10:41:28.329Z]                "newVersion": "45.56.0",
+[2026-12-30T10:41:28.329Z]                "newDigest": "sha512-IYcO2VPnd+eD/iAN+lZ/xOmbMeUzD0hC32vT7P7Zzt0rQvWV+xbpN9yy5XMNiVSPBgNJVnTzHL3N0HODonTrFA==",
+[2026-12-30T10:41:28.329Z]                "packageFile": "package.json",
+[2026-12-30T10:41:28.329Z]                "updateType": "minor",
+[2026-12-30T10:41:28.329Z]                "packageName": "renovate"
+[2026-12-30T10:41:28.329Z]              },
+[2026-12-30T10:41:28.329Z]              {
+[2026-12-30T10:41:28.329Z]                "datasource": "github-releases",
+[2026-12-30T10:41:28.329Z]                "depName": "renovatebot/renovate",
+[2026-12-30T10:41:28.329Z]                "displayPending": "",
+[2026-12-30T10:41:28.329Z]                "fixedVersion": "45.57.0",
+[2026-12-30T10:41:28.329Z]                "currentVersion": "45.57.0",
+[2026-12-30T10:41:28.329Z]                "currentValue": "45.57.0",
+[2026-12-30T10:41:28.329Z]                "newValue": "45.60.0",
+[2026-12-30T10:41:28.329Z]                "newVersion": "45.60.0",
+[2026-12-30T10:41:28.329Z]                "packageFile": "default.json",
+[2026-12-30T10:41:28.329Z]                "updateType": "minor",
+[2026-12-30T10:41:28.329Z]                "packageName": "renovatebot/renovate"
+[2026-12-30T10:41:28.329Z]              }
+[2026-12-30T10:41:28.329Z]            ]
+[2026-12-30T10:41:28.329Z]          },
+[2026-12-30T10:41:28.329Z]          {
+[2026-12-30T10:41:28.329Z]            "baseBranch": "main",
+[2026-12-30T10:41:28.329Z]            "branchName": "renovate/lock-file-maintenance",
+[2026-12-30T10:41:28.329Z]            "prNo": null,
+[2026-12-30T10:41:28.329Z]            "prTitle": "chore(deps): lock file maintenance",
+[2026-12-30T10:41:28.329Z]            "result": "not-scheduled",
+[2026-12-30T10:41:28.329Z]            "upgrades": [
+[2026-12-30T10:41:28.329Z]              {
+[2026-12-30T10:41:28.329Z]                "displayPending": "",
+[2026-12-30T10:41:28.329Z]                "packageFile": "webhook/package.json",
+[2026-12-30T10:41:28.329Z]                "updateType": "lockFileMaintenance"
+[2026-12-30T10:41:28.329Z]              },
+[2026-12-30T10:41:28.329Z]              {
+[2026-12-30T10:41:28.329Z]                "displayPending": "",
+[2026-12-30T10:41:28.329Z]                "packageFile": "package.json",
+[2026-12-30T10:41:28.329Z]                "updateType": "lockFileMaintenance"
+[2026-12-30T10:41:28.329Z]              },
+[2026-12-30T10:41:28.329Z]              {
+[2026-12-30T10:41:28.329Z]                "displayPending": "",
+[2026-12-30T10:41:28.329Z]                "packageFile": "mise.toml",
+[2026-12-30T10:41:28.329Z]                "updateType": "lockFileMaintenance"
+[2026-12-30T10:41:28.329Z]              }
+[2026-12-30T10:41:28.329Z]            ]
+[2026-12-30T10:41:28.329Z]          }
+[2026-12-30T10:41:28.329Z]        ]
+[2026-12-30T10:41:28.329Z] DEBUG: Updates summary (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.329Z]        "updateSummary": [
+[2026-12-30T10:41:28.329Z]          {
+[2026-12-30T10:41:28.329Z]            "baseBranch": "main",
+[2026-12-30T10:41:28.329Z]            "total": 11,
+[2026-12-30T10:41:28.329Z]            "vulnerabilityAlert": 0,
+[2026-12-30T10:41:28.329Z]            "updates": {"minor": 8, "lockFileMaintenance": 3},
+[2026-12-30T10:41:28.329Z]            "managers": {
+[2026-12-30T10:41:28.329Z]              "regex": {"total": 7, "vulnerabilityAlert": 0, "updates": {"minor": 7}},
+[2026-12-30T10:41:28.329Z]              "npm": {
+[2026-12-30T10:41:28.329Z]                "total": 3,
+[2026-12-30T10:41:28.329Z]                "vulnerabilityAlert": 0,
+[2026-12-30T10:41:28.329Z]                "updates": {"minor": 1, "lockFileMaintenance": 2}
+[2026-12-30T10:41:28.329Z]              },
+[2026-12-30T10:41:28.329Z]              "mise": {
+[2026-12-30T10:41:28.329Z]                "total": 1,
+[2026-12-30T10:41:28.329Z]                "vulnerabilityAlert": 0,
+[2026-12-30T10:41:28.329Z]                "updates": {"lockFileMaintenance": 1}
+[2026-12-30T10:41:28.329Z]              }
+[2026-12-30T10:41:28.329Z]            }
+[2026-12-30T10:41:28.329Z]          }
+[2026-12-30T10:41:28.329Z]        ]
+[2026-12-30T10:41:28.330Z] DEBUG: Renovate repository PR statistics (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.330Z]        "stats": {"total": 324, "open": 0, "closed": 5, "merged": 319},
+[2026-12-30T10:41:28.330Z]        "lastPRMergedAt": "2026-12-28T21:31:13Z"
+[2026-12-30T10:41:28.330Z] DEBUG: Repository result: done, status: activated, enabled: true, onboarded: true (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.332Z] DEBUG: Repository timing splits (milliseconds) (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.332Z]        "splits": {"init": 2506, "onboarding": 0, "extract": 374, "lookup": 45214, "update": 1176},
+[2026-12-30T10:41:28.332Z]        "total": 50906
+[2026-12-30T10:41:28.333Z] DEBUG: Package cache statistics (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.333Z]        "get": {"count": 55, "avgMs": 21, "medianMs": 4, "maxMs": 143, "totalMs": 1136},
+[2026-12-30T10:41:28.333Z]        "set": {"count": 54, "avgMs": 76, "medianMs": 27, "maxMs": 745, "totalMs": 4102}
+[2026-12-30T10:41:28.333Z] DEBUG: Datasource cache statistics (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.333Z]        "npm": {"https://registry.npmjs.org": {"hit": 0, "miss": 0, "set": 0, "skip": 7}},
+[2026-12-30T10:41:28.333Z]        "node-version": {"https://nodejs.org/dist": {"hit": 0, "miss": 0, "set": 0, "skip": 1}},
+[2026-12-30T10:41:28.333Z]        "github-tags": {"https://github.com": {"hit": 0, "miss": 0, "set": 0, "skip": 8}},
+[2026-12-30T10:41:28.333Z]        "github-releases": {"https://github.com": {"hit": 0, "miss": 0, "set": 0, "skip": 3}},
+[2026-12-30T10:41:28.333Z]        "github-release-attachments": {"https://github.com": {"hit": 0, "miss": 0, "set": 0, "skip": 1}},
+[2026-12-30T10:41:28.333Z]        "docker": {"https://index.docker.io": {"hit": 0, "miss": 0, "set": 0, "skip": 1}}
+[2026-12-30T10:41:28.335Z] DEBUG: HTTP statistics (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.335Z]        "hosts": {
+[2026-12-30T10:41:28.335Z]          "api.github.com": {
+[2026-12-30T10:41:28.335Z]            "count": 152,
+[2026-12-30T10:41:28.335Z]            "reqAvgMs": 476,
+[2026-12-30T10:41:28.335Z]            "reqMedianMs": 368,
+[2026-12-30T10:41:28.335Z]            "reqMaxMs": 1740,
+[2026-12-30T10:41:28.335Z]            "queueAvgMs": 0,
+[2026-12-30T10:41:28.335Z]            "queueMedianMs": 0,
+[2026-12-30T10:41:28.335Z]            "queueMaxMs": 2
+[2026-12-30T10:41:28.335Z]          },
+[2026-12-30T10:41:28.335Z]          "ghcr.io": {
+[2026-12-30T10:41:28.335Z]            "count": 48,
+[2026-12-30T10:41:28.335Z]            "reqAvgMs": 169,
+[2026-12-30T10:41:28.335Z]            "reqMedianMs": 88,
+[2026-12-30T10:41:28.335Z]            "reqMaxMs": 1338,
+[2026-12-30T10:41:28.335Z]            "queueAvgMs": 0,
+[2026-12-30T10:41:28.335Z]            "queueMedianMs": 0,
+[2026-12-30T10:41:28.335Z]            "queueMaxMs": 2
+[2026-12-30T10:41:28.335Z]          },
+[2026-12-30T10:41:28.335Z]          "nodejs.org": {
+[2026-12-30T10:41:28.335Z]            "count": 1,
+[2026-12-30T10:41:28.335Z]            "reqAvgMs": 73,
+[2026-12-30T10:41:28.335Z]            "reqMedianMs": 73,
+[2026-12-30T10:41:28.335Z]            "reqMaxMs": 73,
+[2026-12-30T10:41:28.335Z]            "queueAvgMs": 0,
+[2026-12-30T10:41:28.335Z]            "queueMedianMs": 0,
+[2026-12-30T10:41:28.335Z]            "queueMaxMs": 0
+[2026-12-30T10:41:28.335Z]          },
+[2026-12-30T10:41:28.335Z]          "registry.npmjs.org": {
+[2026-12-30T10:41:28.335Z]            "count": 7,
+[2026-12-30T10:41:28.335Z]            "reqAvgMs": 435,
+[2026-12-30T10:41:28.335Z]            "reqMedianMs": 61,
+[2026-12-30T10:41:28.335Z]            "reqMaxMs": 2261,
+[2026-12-30T10:41:28.335Z]            "queueAvgMs": 35,
+[2026-12-30T10:41:28.335Z]            "queueMedianMs": 35,
+[2026-12-30T10:41:28.335Z]            "queueMaxMs": 36
+[2026-12-30T10:41:28.335Z]          }
+[2026-12-30T10:41:28.335Z]        },
+[2026-12-30T10:41:28.335Z]        "requests": 208
+[2026-12-30T10:41:28.335Z] DEBUG: HTTP cache statistics (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.335Z]        "https://api.github.com": {
+[2026-12-30T10:41:28.335Z]          "/repos/idelsink/renovate-runner/contents/default.json": {
+[2026-12-30T10:41:28.335Z]            "hit": 1,
+[2026-12-30T10:41:28.335Z]            "miss": 0
+[2026-12-30T10:41:28.335Z]          },
+[2026-12-30T10:41:28.335Z]          "/repos/idelsink/renovate-runner/contents/renovate.json": {
+[2026-12-30T10:41:28.335Z]            "hit": 3,
+[2026-12-30T10:41:28.335Z]            "miss": 0
+[2026-12-30T10:41:28.335Z]          },
+[2026-12-30T10:41:28.335Z]          "/repos/idelsink/renovate-runner/issues/173": {"hit": 3, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/repos/idelsink/renovate-runner/pulls": {"hit": 0, "miss": 1}
+[2026-12-30T10:41:28.335Z]        },
+[2026-12-30T10:41:28.335Z]        "https://ghcr.io": {
+[2026-12-30T10:41:28.335Z]          "/token": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/v2/renovatebot/renovate/manifests/45.57": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/v2/renovatebot/renovate/manifests/45.57.0": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/v2/renovatebot/renovate/manifests/45.60": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/v2/renovatebot/renovate/manifests/45.60.0": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/v2/renovatebot/renovate/manifests/latest": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/v2/renovatebot/renovate/manifests/sha256:37b311a0a4b3f470677a91273e8885c1f1f0799a38b02a7d3559a1e4e58d5d7b": {
+[2026-12-30T10:41:28.335Z]            "hit": 0,
+[2026-12-30T10:41:28.335Z]            "miss": 1
+[2026-12-30T10:41:28.335Z]          },
+[2026-12-30T10:41:28.335Z]          "/v2/renovatebot/renovate/manifests/sha256:bd340e80c21aa82141ee3d6c5514ab161cb373caa92e38dde32cf4268a26a392": {
+[2026-12-30T10:41:28.335Z]            "hit": 0,
+[2026-12-30T10:41:28.335Z]            "miss": 1
+[2026-12-30T10:41:28.335Z]          }
+[2026-12-30T10:41:28.335Z]        },
+[2026-12-30T10:41:28.335Z]        "https://registry.npmjs.org": {
+[2026-12-30T10:41:28.335Z]          "/@octokit%2Fauth-app": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/@octokit%2Fcore": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/@octokit%2Fwebhooks-methods": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/dedent": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/json5": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/renovate": {"hit": 0, "miss": 1},
+[2026-12-30T10:41:28.335Z]          "/wrangler": {"hit": 0, "miss": 1}
+[2026-12-30T10:41:28.335Z]        }
+[2026-12-30T10:41:28.336Z] DEBUG: Lookup statistics (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.336Z]        "npm": {"count": 10, "avgMs": 1357, "medianMs": 267, "maxMs": 5233, "totalMs": 13568},
+[2026-12-30T10:41:28.336Z]        "github-runners": {"count": 5, "avgMs": 28, "medianMs": 39, "maxMs": 44, "totalMs": 139},
+[2026-12-30T10:41:28.336Z]        "node-version": {"count": 2, "avgMs": 268, "medianMs": 271, "maxMs": 271, "totalMs": 536},
+[2026-12-30T10:41:28.336Z]        "github-tags": {"count": 23, "avgMs": 1470, "medianMs": 1287, "maxMs": 10066, "totalMs": 33814},
+[2026-12-30T10:41:28.336Z]        "github-releases": {"count": 3, "avgMs": 15393, "medianMs": 2209, "maxMs": 42660, "totalMs": 46179},
+[2026-12-30T10:41:28.336Z]        "github-release-attachments": {"count": 2, "avgMs": 6405, "medianMs": 6405, "maxMs": 6405, "totalMs": 12809},
+[2026-12-30T10:41:28.336Z]        "docker": {"count": 5, "avgMs": 9342, "medianMs": 9387, "maxMs": 9560, "totalMs": 46708}
+[2026-12-30T10:41:28.338Z] DEBUG: getReleases statistics summary (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.338Z]        "stats": {
+[2026-12-30T10:41:28.338Z]          "count": 22,
+[2026-12-30T10:41:28.338Z]          "avgMs": 4001,
+[2026-12-30T10:41:28.338Z]          "medianMs": 1301.650251,
+[2026-12-30T10:41:28.338Z]          "maxMs": 42392.499297,
+[2026-12-30T10:41:28.338Z]          "totalMs": 88028.353003
+[2026-12-30T10:41:28.338Z]        },
+[2026-12-30T10:41:28.338Z]        "datasources": {
+[2026-12-30T10:41:28.338Z]          "github-runners": {
+[2026-12-30T10:41:28.338Z]            "stats": {
+[2026-12-30T10:41:28.338Z]              "count": 1,
+[2026-12-30T10:41:28.338Z]              "avgMs": 1,
+[2026-12-30T10:41:28.338Z]              "medianMs": 1.0997,
+[2026-12-30T10:41:28.338Z]              "maxMs": 1.0997,
+[2026-12-30T10:41:28.338Z]              "totalMs": 1.0997
+[2026-12-30T10:41:28.338Z]            },
+[2026-12-30T10:41:28.338Z]            "registryUrls": {
+[2026-12-30T10:41:28.338Z]              "": {
+[2026-12-30T10:41:28.338Z]                "stats": {
+[2026-12-30T10:41:28.338Z]                  "count": 1,
+[2026-12-30T10:41:28.338Z]                  "avgMs": 1,
+[2026-12-30T10:41:28.338Z]                  "medianMs": 1.0997,
+[2026-12-30T10:41:28.338Z]                  "maxMs": 1.0997,
+[2026-12-30T10:41:28.338Z]                  "totalMs": 1.0997
+[2026-12-30T10:41:28.338Z]                }
+[2026-12-30T10:41:28.338Z]              }
+[2026-12-30T10:41:28.338Z]            }
+[2026-12-30T10:41:28.338Z]          },
+[2026-12-30T10:41:28.338Z]          "npm": {
+[2026-12-30T10:41:28.338Z]            "stats": {
+[2026-12-30T10:41:28.338Z]              "count": 7,
+[2026-12-30T10:41:28.338Z]              "avgMs": 1032,
+[2026-12-30T10:41:28.338Z]              "medianMs": 249.183763,
+[2026-12-30T10:41:28.338Z]              "maxMs": 4530.780563,
+[2026-12-30T10:41:28.338Z]              "totalMs": 7220.763974
+[2026-12-30T10:41:28.338Z]            },
+[2026-12-30T10:41:28.338Z]            "registryUrls": {
+[2026-12-30T10:41:28.338Z]              "https://registry.npmjs.org": {
+[2026-12-30T10:41:28.338Z]                "stats": {
+[2026-12-30T10:41:28.338Z]                  "count": 7,
+[2026-12-30T10:41:28.338Z]                  "avgMs": 1032,
+[2026-12-30T10:41:28.338Z]                  "medianMs": 249.183763,
+[2026-12-30T10:41:28.338Z]                  "maxMs": 4530.780563,
+[2026-12-30T10:41:28.338Z]                  "totalMs": 7220.763974
+[2026-12-30T10:41:28.338Z]                }
+[2026-12-30T10:41:28.338Z]              }
+[2026-12-30T10:41:28.338Z]            }
+[2026-12-30T10:41:28.338Z]          },
+[2026-12-30T10:41:28.338Z]          "node-version": {
+[2026-12-30T10:41:28.338Z]            "stats": {
+[2026-12-30T10:41:28.338Z]              "count": 1,
+[2026-12-30T10:41:28.338Z]              "avgMs": 209,
+[2026-12-30T10:41:28.338Z]              "medianMs": 209.169353,
+[2026-12-30T10:41:28.338Z]              "maxMs": 209.169353,
+[2026-12-30T10:41:28.338Z]              "totalMs": 209.169353
+[2026-12-30T10:41:28.338Z]            },
+[2026-12-30T10:41:28.338Z]            "registryUrls": {
+[2026-12-30T10:41:28.338Z]              "https://nodejs.org/dist": {
+[2026-12-30T10:41:28.338Z]                "stats": {
+[2026-12-30T10:41:28.338Z]                  "count": 1,
+[2026-12-30T10:41:28.338Z]                  "avgMs": 209,
+[2026-12-30T10:41:28.338Z]                  "medianMs": 209.169353,
+[2026-12-30T10:41:28.338Z]                  "maxMs": 209.169353,
+[2026-12-30T10:41:28.338Z]                  "totalMs": 209.169353
+[2026-12-30T10:41:28.338Z]                }
+[2026-12-30T10:41:28.338Z]              }
+[2026-12-30T10:41:28.338Z]            }
+[2026-12-30T10:41:28.338Z]          },
+[2026-12-30T10:41:28.338Z]          "github-tags": {
+[2026-12-30T10:41:28.338Z]            "stats": {
+[2026-12-30T10:41:28.338Z]              "count": 8,
+[2026-12-30T10:41:28.338Z]              "avgMs": 2631,
+[2026-12-30T10:41:28.338Z]              "medianMs": 1381.834919,
+[2026-12-30T10:41:28.338Z]              "maxMs": 10029.644664,
+[2026-12-30T10:41:28.338Z]              "totalMs": 21046.140642
+[2026-12-30T10:41:28.338Z]            },
+[2026-12-30T10:41:28.338Z]            "registryUrls": {
+[2026-12-30T10:41:28.338Z]              "https://github.com": {
+[2026-12-30T10:41:28.338Z]                "stats": {
+[2026-12-30T10:41:28.338Z]                  "count": 8,
+[2026-12-30T10:41:28.338Z]                  "avgMs": 2631,
+[2026-12-30T10:41:28.338Z]                  "medianMs": 1381.834919,
+[2026-12-30T10:41:28.338Z]                  "maxMs": 10029.644664,
+[2026-12-30T10:41:28.338Z]                  "totalMs": 21046.140642
+[2026-12-30T10:41:28.338Z]                }
+[2026-12-30T10:41:28.338Z]              }
+[2026-12-30T10:41:28.338Z]            }
+[2026-12-30T10:41:28.338Z]          },
+[2026-12-30T10:41:28.338Z]          "github-releases": {
+[2026-12-30T10:41:28.338Z]            "stats": {
+[2026-12-30T10:41:28.338Z]              "count": 3,
+[2026-12-30T10:41:28.338Z]              "avgMs": 15298,
+[2026-12-30T10:41:28.338Z]              "medianMs": 2199.272421,
+[2026-12-30T10:41:28.338Z]              "maxMs": 42392.499297,
+[2026-12-30T10:41:28.338Z]              "totalMs": 45893.421969
+[2026-12-30T10:41:28.338Z]            },
+[2026-12-30T10:41:28.338Z]            "registryUrls": {
+[2026-12-30T10:41:28.338Z]              "https://github.com": {
+[2026-12-30T10:41:28.338Z]                "stats": {
+[2026-12-30T10:41:28.338Z]                  "count": 3,
+[2026-12-30T10:41:28.338Z]                  "avgMs": 15298,
+[2026-12-30T10:41:28.338Z]                  "medianMs": 2199.272421,
+[2026-12-30T10:41:28.338Z]                  "maxMs": 42392.499297,
+[2026-12-30T10:41:28.338Z]                  "totalMs": 45893.421969
+[2026-12-30T10:41:28.338Z]                }
+[2026-12-30T10:41:28.338Z]              }
+[2026-12-30T10:41:28.338Z]            }
+[2026-12-30T10:41:28.338Z]          },
+[2026-12-30T10:41:28.338Z]          "github-release-attachments": {
+[2026-12-30T10:41:28.338Z]            "stats": {
+[2026-12-30T10:41:28.338Z]              "count": 1,
+[2026-12-30T10:41:28.338Z]              "avgMs": 6371,
+[2026-12-30T10:41:28.338Z]              "medianMs": 6370.646597,
+[2026-12-30T10:41:28.338Z]              "maxMs": 6370.646597,
+[2026-12-30T10:41:28.338Z]              "totalMs": 6370.646597
+[2026-12-30T10:41:28.338Z]            },
+[2026-12-30T10:41:28.338Z]            "registryUrls": {
+[2026-12-30T10:41:28.338Z]              "https://github.com": {
+[2026-12-30T10:41:28.338Z]                "stats": {
+[2026-12-30T10:41:28.338Z]                  "count": 1,
+[2026-12-30T10:41:28.338Z]                  "avgMs": 6371,
+[2026-12-30T10:41:28.338Z]                  "medianMs": 6370.646597,
+[2026-12-30T10:41:28.338Z]                  "maxMs": 6370.646597,
+[2026-12-30T10:41:28.338Z]                  "totalMs": 6370.646597
+[2026-12-30T10:41:28.338Z]                }
+[2026-12-30T10:41:28.338Z]              }
+[2026-12-30T10:41:28.338Z]            }
+[2026-12-30T10:41:28.338Z]          },
+[2026-12-30T10:41:28.338Z]          "docker": {
+[2026-12-30T10:41:28.338Z]            "stats": {
+[2026-12-30T10:41:28.338Z]              "count": 1,
+[2026-12-30T10:41:28.338Z]              "avgMs": 7287,
+[2026-12-30T10:41:28.338Z]              "medianMs": 7287.1107680000005,
+[2026-12-30T10:41:28.338Z]              "maxMs": 7287.1107680000005,
+[2026-12-30T10:41:28.338Z]              "totalMs": 7287.1107680000005
+[2026-12-30T10:41:28.338Z]            },
+[2026-12-30T10:41:28.338Z]            "registryUrls": {
+[2026-12-30T10:41:28.338Z]              "https://index.docker.io": {
+[2026-12-30T10:41:28.338Z]                "stats": {
+[2026-12-30T10:41:28.338Z]                  "count": 1,
+[2026-12-30T10:41:28.338Z]                  "avgMs": 7287,
+[2026-12-30T10:41:28.338Z]                  "medianMs": 7287.1107680000005,
+[2026-12-30T10:41:28.338Z]                  "maxMs": 7287.1107680000005,
+[2026-12-30T10:41:28.338Z]                  "totalMs": 7287.1107680000005
+[2026-12-30T10:41:28.338Z]                }
+[2026-12-30T10:41:28.338Z]              }
+[2026-12-30T10:41:28.338Z]            }
+[2026-12-30T10:41:28.338Z]          }
+[2026-12-30T10:41:28.338Z]        }
+[2026-12-30T10:41:28.338Z] DEBUG: Cache fallback URLs (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.338Z]        "count": 0,
+[2026-12-30T10:41:28.338Z]        "hits": {}
+[2026-12-30T10:41:28.338Z] DEBUG: Abandoned package statistics (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.338Z]        "npm": {
+[2026-12-30T10:41:28.338Z]          "@octokit/webhooks-methods": "2025-05-20T15:41:37.592Z",
+[2026-12-30T10:41:28.338Z]          "json5": "2022-12-31T17:11:32.047Z"
+[2026-12-30T10:41:28.338Z]        }
+[2026-12-30T10:41:28.338Z] DEBUG: Git operations statistics (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.338Z]        "other": {
+[2026-12-30T10:41:28.338Z]          "count": 5,
+[2026-12-30T10:41:28.338Z]          "avgMs": 95,
+[2026-12-30T10:41:28.338Z]          "medianMs": 9.756672,
+[2026-12-30T10:41:28.338Z]          "maxMs": 433.468672,
+[2026-12-30T10:41:28.338Z]          "totalMs": 473
+[2026-12-30T10:41:28.338Z]        },
+[2026-12-30T10:41:28.338Z]        "clone": {
+[2026-12-30T10:41:28.338Z]          "count": 1,
+[2026-12-30T10:41:28.338Z]          "avgMs": 1110,
+[2026-12-30T10:41:28.338Z]          "medianMs": 1110.436352,
+[2026-12-30T10:41:28.338Z]          "maxMs": 1110.436352,
+[2026-12-30T10:41:28.338Z]          "totalMs": 1111
+[2026-12-30T10:41:28.338Z]        }
+[2026-12-30T10:41:28.338Z]  INFO: Repository finished (repository=idelsink/renovate-runner)
+[2026-12-30T10:41:28.338Z]        "cloned": true,
+[2026-12-30T10:41:28.338Z]        "durationMs": 50906,
+[2026-12-30T10:41:28.338Z]        "result": "done",
+[2026-12-30T10:41:28.338Z]        "status": "activated",
+[2026-12-30T10:41:28.338Z]        "enabled": true,
+[2026-12-30T10:41:28.338Z]        "onboarded": true,
+[2026-12-30T10:41:28.338Z]        "exitCode": 0
+[2026-12-30T10:41:28.338Z] DEBUG: Checking file package cache for expired items
+[2026-12-30T10:41:28.431Z] DEBUG: Cache GC: kept 41 content entries (3509632 bytes), removed 0 orphaned (0 bytes) in 88ms
+[2026-12-30T10:41:28.431Z] DEBUG: Deleted 0 of 54 file cached entries in 93ms
